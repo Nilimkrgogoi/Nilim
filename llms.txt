@@ -1,0 +1,47 @@
+# Nilim Kumar Gogoi (Nilim Gogoi / Nilimkrgogoi)
+
+> Aspiring Full Stack Developer and final-year B.Tech Computer Science and Engineering student at Barak Valley Engineering College (BVEC), Assam, India (expected graduation: 2027).
+
+This optional, supplementary index summarizes verified public portfolio information for AI search tools and assistive readers.
+
+## Identity & Profiles
+- **Full Name:** Nilim Kumar Gogoi
+- **Alternative Names:** Nilim Gogoi, Nilimkrgogoi
+- **Role:** Aspiring Full Stack Developer
+- **Location:** Guwahati, Assam, India
+- **Official Portfolio:** https://nilimkrgogoi.github.io/Nilim/
+- **GitHub:** https://github.com/Nilimkrgogoi
+- **LinkedIn:** https://www.linkedin.com/in/nilimkrgogoi
+- **Availability:** Open to software engineering internships and entry-level full-stack developer roles.
+
+## Key Pages
+- [Home](https://nilimkrgogoi.github.io/Nilim/): Overview, featured projects, technical skills index, education & experience snapshot, and contact links.
+- [About](https://nilimkrgogoi.github.io/Nilim/about.html): Full biography, education history, five internships, technical interests, and certifications.
+- [Projects](https://nilimkrgogoi.github.io/Nilim/projects.html): Complete archive of six documented engineering builds.
+- [Résumé](https://nilimkrgogoi.github.io/Nilim/resume.html): Online one-page résumé and PDF download.
+
+## Education
+- **B.Tech in Computer Science & Engineering (Lateral Entry)** — Barak Valley Engineering College (BVEC), Assam (Sep 2024 – Jul 2027 Expected)
+- **Diploma in Computer Science & Engineering** — Nalbari Polytechnic, Assam (Oct 2021 – Jun 2024 · CGPA: 7.2/10)
+
+## Technical Skills
+- **Frontend:** HTML5, CSS3, JavaScript (ES6+), Bootstrap, Jinja2 Templates
+- **Backend:** Python, FastAPI, PHP, Streamlit, REST APIs & JSON, SimPy, OpenCV
+- **Databases:** MySQL, SQLite, PostgreSQL / Supabase, Firebase, Relational Schema Design
+- **Languages:** Python, JavaScript, PHP, SQL, Java, C, C++
+- **Tools & Deployment:** Git, GitHub, VS Code, Linux (Ubuntu), Postman, Figma, Docker & Docker Compose, GitHub Pages, Apache, Uvicorn
+
+## Featured Projects
+- [Digital Seva Assam](https://nilimkrgogoi.github.io/Nilim/projects/digital-sewa-assam.html): PHP 8.4, PostgreSQL (Supabase), and Docker citizen service portal (https://github.com/Nilimkrgogoi/digital-sewa-assam).
+- [Smart Attendance System](https://nilimkrgogoi.github.io/Nilim/projects/smart-attendance-system.html): Python, Streamlit, OpenCV face recognition, QR code, and SQLite attendance portal (https://github.com/Nilimkrgogoi/smart_attendance_system).
+- [Edge Computing Simulation (EdgeScope)](https://nilimkrgogoi.github.io/Nilim/projects/edge-computing-simulation.html): FastAPI, SimPy, SQLite, and Chart.js Round Robin simulation workbench (https://github.com/Nilimkrgogoi/Edge_Computing).
+- [Assam Tourism Portal (Awesome Assam)](https://nilimkrgogoi.github.io/Nilim/projects/assam-tourism.html): FastAPI, SQLAlchemy, SQLite, and Jinja2 statutory tourism governance portal across 35 Assam districts (https://github.com/Nilimkrgogoi/assam_tourism_demo).
+- [Exam Cell Management System](https://nilimkrgogoi.github.io/Nilim/projects/exam-cell-management.html): PHP, MySQL, JavaScript, and Bootstrap examination administration portal (https://github.com/Nilimkrgogoi/Exam-cell-management-system-).
+- [Smart Home Security System](https://nilimkrgogoi.github.io/Nilim/projects/smart-home-security.html): Arduino Uno C/C++ IoT prototype with HC-SR04 ultrasonic and LDR sensors (https://github.com/Nilimkrgogoi/Smart-Home-Security-System).
+
+## Internship Experience
+- **DITEC, Government of Assam (Jul 2026):** Information Technology Intern — reviewed eOffice, ePrastuti, RoW Portal, Aadhaar AUA/KUA, NeVA, and ASDC infrastructure.
+- **Gauhati University (Jul 2025):** AI & Machine Learning Intern — supervised classification models using Python, Pandas, NumPy, Scikit-learn, and Matplotlib.
+- **PRISM Infosystems Ltd (Jan 2024):** Web Developer Intern — responsive pages and CRUD workflows using HTML, CSS, JavaScript, Bootstrap, PHP, and MySQL.
+- **NIELIT, Tezpur (Aug 2023):** IoT using Arduino Intern — embedded C/C++ circuits and real-time sensor interfacing.
+- **AMTRON, Guwahati (Feb – Mar 2023):** Python Programming Intern — core Python scripting and file automation utilities.

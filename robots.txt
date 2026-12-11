@@ -1,0 +1,34 @@
+# robots.txt for Nilim Kumar Gogoi Portfolio
+# NOTE: On GitHub Pages project sites (https://nilimkrgogoi.github.io/Nilim/),
+# crawlers read robots.txt from the root origin (https://nilimkrgogoi.github.io/robots.txt).
+# Copy this file to the root of a Nilimkrgogoi/Nilimkrgogoi.github.io repository
+# (or attach a custom domain) so root-level crawler directives take effect.
+
+# --- Traditional Search Crawlers (Search Indexing Permitted) ---
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# --- AI Search Discovery Crawlers (Search & Citation Permitted) ---
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# --- AI Model Training Crawlers (Separate from AI Search) ---
+# Change "Allow: /" to "Disallow: /" below if you prefer to opt out of model training
+# while keeping AI search indexing (OAI-SearchBot / PerplexityBot) enabled.
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# --- Default Crawler Policy ---
+User-agent: *
+Allow: /
+
+Sitemap: https://nilimkrgogoi.github.io/Nilim/sitemap.xml
