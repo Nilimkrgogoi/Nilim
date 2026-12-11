@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Attendance System — Case Study | Nilim Kumar Gogoi</title>
+  <meta name="description" content="Case study for Smart Attendance Management System built with Python, Streamlit, OpenCV face recognition, QR codes, and SQLite.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/projects.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-bar">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="../index.html" class="nav-link">Home</a>
+          <a href="../projects.html" class="nav-link" aria-current="page">Work</a>
+          <a href="../about.html" class="nav-link">About</a>
+          <a href="../resume.html" class="nav-link">Résumé</a>
+          <a href="../index.html#contact" class="nav-link">Contact</a>
+        </nav>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <span>Menu</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+        </button>
+      </div>
+      <div class="nav-subbar">
+        <span class="tech-label nav-subbar__location"><span class="nav-subbar__marker" aria-hidden="true"></span>Based in Assam, India.</span>
+        <span class="tech-label nav-subbar__right">Case Study · 02</span>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <div class="container">
+        <nav class="mobile-drawer__list" aria-label="Mobile navigation">
+          <a href="../index.html" class="mobile-drawer__link"><span>Home</span><span class="tech-label">01</span></a>
+          <a href="../projects.html" class="mobile-drawer__link" aria-current="page"><span>Work</span><span class="tech-label">02</span></a>
+          <a href="../about.html" class="mobile-drawer__link"><span>About</span><span class="tech-label">03</span></a>
+          <a href="../resume.html" class="mobile-drawer__link"><span>Résumé</span><span class="tech-label">04</span></a>
+          <a href="../index.html#contact" class="mobile-drawer__link"><span>Contact</span><span class="tech-label">05</span></a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="case-breadcrumb">
+      <div class="container">
+        <a href="../projects.html" class="inline-link">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"></path><path d="m12 19-7-7 7-7"></path></svg>
+          <span>Back to All Projects</span>
+        </a>
+      </div>
+    </div>
+
+    <section class="case-hero">
+      <div class="container">
+        <div class="case-hero__top" data-reveal>
+          <span class="case-hero__num">Case Study 02</span>
+          <span class="tech-label">Computer Vision · Streamlit / OpenCV</span>
+        </div>
+        <h1 class="case-hero__title" data-reveal>Smart Attendance Management System</h1>
+        <p class="case-hero__summary" data-reveal>
+          A browser-based Streamlit attendance platform replacing desktop kiosk constraints with browser camera capture, pairing 12-digit QR identification and OpenCV face recognition with strict check-in/check-out time policies and CSV administration.
+        </p>
+        <div class="case-hero__actions" data-reveal>
+          <a href="https://github.com/Nilimkrgogoi/smart_attendance_system" class="btn" target="_blank" rel="noopener noreferrer">
+            <span>View GitHub Repository</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <dl class="case-specs" data-reveal>
+        <div class="case-spec"><dt>Role</dt><dd>Python &amp; CV Developer</dd></div>
+        <div class="case-spec"><dt>Frontend / Router</dt><dd>Streamlit (st.navigation)</dd></div>
+        <div class="case-spec"><dt>Vision &amp; QR</dt><dd>OpenCV Haar Cascade + QR Utils</dd></div>
+        <div class="case-spec"><dt>Persistence</dt><dd>SQLite + Local Photo Logs</dd></div>
+      </dl>
+    </section>
+
+    <section class="case-body">
+      <div class="container">
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">01 / Problem</span>
+            <h2 class="case-section__heading">Proxy attendance &amp; kiosk limits</h2>
+          </div>
+          <div class="prose">
+            <p>
+              Traditional sign-in registers and simple ID-card scanners are vulnerable to proxy check-ins, while desktop Tkinter + OpenCV webcam loops require physical access to the host machine's camera drivers and lack remote administrative visibility.
+            </p>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">02 / Solution</span>
+            <h2 class="case-section__heading">Two-factor browser verification</h2>
+          </div>
+          <div class="prose">
+            <p>
+              Re-architected as a Streamlit web application using <code>st.camera_input()</code> so the browser handles webcam permission and still-frame capture natively across devices. Employees identify themselves via their generated 12-digit QR code or manual ID entry, verify identity through OpenCV face matching, and follow strict daily time-window logic before attendance is recorded.
+            </p>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">03 / Technologies</span>
+            <h2 class="case-section__heading">Verified stack</h2>
+          </div>
+          <div>
+            <ul class="case-list">
+              <li><strong>Python &amp; Streamlit:</strong> Dynamic sidebar routing via <code>st.navigation()</code> (<code>Home.py</code>) exposing admin pages only after authentication.</li>
+              <li><strong>OpenCV &amp; Haar Cascades:</strong> Face detection (<code>haarcascade_frontalface_default.xml</code>), sample training (<code>trainer.yml</code>), and live verification in <code>face_utils.py</code>.</li>
+              <li><strong>QR Generation &amp; Decoding:</strong> Encodes 12-digit Employee IDs into downloadable PNG passes and decodes camera frames in <code>qr_utils.py</code>.</li>
+              <li><strong>SQLite (<code>database.py</code>):</strong> Stores employee records, contact details, daily scan timestamps, verification outcome, and snapshot references.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">04 / Architecture</span>
+            <h2 class="case-section__heading">Verification &amp; RBAC pipeline</h2>
+          </div>
+          <div>
+            <pre class="case-arch-box">Employee ──▶ Scan QR / Enter 12-Digit ID ──▶ Lookup in attendance.db
+                                                       │
+         ┌─────────────────────────────────────────────┴───────────────────────────────┐
+         ▼ (Before 11:00 AM, no check-in)                                              ▼ (From 5:00 PM, checked in)
+  Open Browser Camera                                                           Open Browser Camera
+         │                                                                             │
+         └──────────────▶ face_utils.py (Haar Cascade + LBPH Recognizer) ◀─────────────┘
+                                 │
+                 ┌───────────────┴───────────────┐
+                 ▼ Match                         ▼ No Match
+        Mark Check-In / Out             Log "Access Denied" + Photo
+        Save to attendance_photos/      Audit trail preserved</pre>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">05 / Functionality</span>
+            <h2 class="case-section__heading">Core capabilities</h2>
+          </div>
+          <div>
+            <ul class="case-list">
+              <li>Strict attendance window rules: Check-In permitted before 11:00 AM; Check-Out unlocked from 5:00 PM onward after a valid Check-In.</li>
+              <li>Admin enrollment workflow (<code>register_employee.py</code>) requiring validated 12-digit ID, phone number, and at least 5 face samples before retraining.</li>
+              <li>Automatic PNG QR code generation downloadable during enrollment or anytime from <code>view_employees.py</code>.</li>
+              <li>Audit snapshot logging (<code>attendance_photos/</code>) on both matched and rejected attempts, with filterable logs and CSV exports in <code>reports.py</code>.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">06 / Challenges</span>
+            <h2 class="case-section__heading">Engineering lessons</h2>
+          </div>
+          <div class="prose">
+            <p>
+              Transitioning from an always-on OpenCV desktop loop to Streamlit's stateless rerun model meant carefully structuring session state and using <code>st.camera_input()</code> only when the time-window check permits an action.
+            </p>
+            <p>
+              Separating authentication cleanly via <code>st.navigation()</code> in <code>Home.py</code> also solved the common Streamlit limitation where static <code>pages/</code> files remain exposed to unauthenticated visitors.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container">
+      <nav class="case-pagination" aria-label="Case study pagination">
+        <a href="digital-sewa-assam.html" class="case-pagination__link">
+          <span class="tech-label">Previous Case Study</span>
+          <span class="case-pagination__title">← 01 / Digital Seva Assam</span>
+        </a>
+        <a href="edge-computing-simulation.html" class="case-pagination__link">
+          <span class="tech-label">Next Case Study</span>
+          <span class="case-pagination__title">03 / Edge Computing Simulation →</span>
+        </a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="tech-label">Nilim Kumar Gogoi — Full Stack Developer</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="../index.html">Home</a>
+          <a href="../projects.html">Work</a>
+          <a href="../about.html">About</a>
+          <a href="../resume.html">Résumé</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+        <div class="footer-meta">
+          <span>&copy; <span id="current-year">2026</span> Nilim Kumar Gogoi. All rights reserved.</span>
+          <span>Handcrafted with HTML5, CSS3 &amp; Vanilla JS · Assam, India</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+</body>
+</html>

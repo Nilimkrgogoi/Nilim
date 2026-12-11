@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assam Tourism Portal — Case Study | Nilim Kumar Gogoi</title>
+  <meta name="description" content="Case study for Awesome Assam Tourism Portal: statutory tourism governance platform built with FastAPI, SQLAlchemy, SQLite, Jinja2, and Pytest.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/projects.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-bar">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="../index.html" class="nav-link">Home</a>
+          <a href="../projects.html" class="nav-link" aria-current="page">Work</a>
+          <a href="../about.html" class="nav-link">About</a>
+          <a href="../resume.html" class="nav-link">Résumé</a>
+          <a href="../index.html#contact" class="nav-link">Contact</a>
+        </nav>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <span>Menu</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+        </button>
+      </div>
+      <div class="nav-subbar">
+        <span class="tech-label nav-subbar__location"><span class="nav-subbar__marker" aria-hidden="true"></span>Based in Assam, India.</span>
+        <span class="tech-label nav-subbar__right">Case Study · 04</span>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <div class="container">
+        <nav class="mobile-drawer__list" aria-label="Mobile navigation">
+          <a href="../index.html" class="mobile-drawer__link"><span>Home</span><span class="tech-label">01</span></a>
+          <a href="../projects.html" class="mobile-drawer__link" aria-current="page"><span>Work</span><span class="tech-label">02</span></a>
+          <a href="../about.html" class="mobile-drawer__link"><span>About</span><span class="tech-label">03</span></a>
+          <a href="../resume.html" class="mobile-drawer__link"><span>Résumé</span><span class="tech-label">04</span></a>
+          <a href="../index.html#contact" class="mobile-drawer__link"><span>Contact</span><span class="tech-label">05</span></a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="case-breadcrumb">
+      <div class="container">
+        <a href="../projects.html" class="inline-link">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"></path><path d="m12 19-7-7 7-7"></path></svg>
+          <span>Back to All Projects</span>
+        </a>
+      </div>
+    </div>
+
+    <section class="case-hero">
+      <div class="container">
+        <div class="case-hero__top" data-reveal>
+          <span class="case-hero__num">Case Study 04</span>
+          <span class="tech-label">Governance Platform · FastAPI / SQLAlchemy</span>
+        </div>
+        <h1 class="case-hero__title" data-reveal>Assam Tourism Portal (Awesome Assam)</h1>
+        <p class="case-hero__summary" data-reveal>
+          A multi-role statutory tourism portal modelled on the Assam Tourism (Development and Registration) Act, 2024—connecting tourists, guides, homestay owners, and District Tourism Officers across all 35 administrative districts of Assam.
+        </p>
+        <div class="case-hero__actions" data-reveal>
+          <a href="https://github.com/Nilimkrgogoi/assam_tourism_demo" class="btn" target="_blank" rel="noopener noreferrer">
+            <span>View GitHub Repository</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <dl class="case-specs" data-reveal>
+        <div class="case-spec"><dt>Architecture</dt><dd>Layered Routers, Services &amp; Models</dd></div>
+        <div class="case-spec"><dt>Roles (RBAC)</dt><dd>Tourist, Guide, Owner, DTO, Admin</dd></div>
+        <div class="case-spec"><dt>Jurisdictions</dt><dd>All 35 Districts of Assam</dd></div>
+        <div class="case-spec"><dt>Verification</dt><dd>Pytest Suite (Auth, DTO, Grievance)</dd></div>
+      </dl>
+    </section>
+
+    <section class="case-body">
+      <div class="container">
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">01 / Problem</span>
+            <h2 class="case-section__heading">Statutory routing &amp; accountability</h2>
+          </div>
+          <div class="prose">
+            <p>
+              Tourism service registration and grievance redressal span distinct statutory forms (Form 1.A–1.G for homestays and Form 2.A–2.G for tour guides) and district-level oversight. Without structured routing, service approvals and tourist complaints cannot automatically reach the designated District Tourism Officer (DTO).
+            </p>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">02 / Solution</span>
+            <h2 class="case-section__heading">Jurisdiction-aware RBAC portal</h2>
+          </div>
+          <div class="prose">
+            <p>
+              Implemented a modular FastAPI + SQLAlchemy platform with dedicated routers and service layers. When a guide or property owner registers a service in a district, the routing service maps it to that district's presiding DTO for approval, rejection, or resubmission—and only approved services publish to tourist search.
+            </p>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">03 / Technologies</span>
+            <h2 class="case-section__heading">Verified stack</h2>
+          </div>
+          <div>
+            <ul class="case-list">
+              <li><strong>FastAPI &amp; Pydantic:</strong> Modular routers (<code>auth</code>, <code>tourist</code>, <code>guide</code>, <code>property_owner</code>, <code>dto</code>, <code>admin</code>, <code>grievance</code>) and schema validation.</li>
+              <li><strong>SQLAlchemy &amp; Alembic:</strong> Ten normalized models covering users, 35 Assam districts, DTO officers, guide packages, properties, bookings, reviews, grievances, and notifications.</li>
+              <li><strong>Security:</strong> Native bcrypt password hashing, JWT / cookie session handling, and role-based access control dependencies.</li>
+              <li><strong>Jinja2 &amp; Accessibility JS:</strong> Client-side A-/A/A+ font scaling (12px–22px) and English/Assamese bilingual toggle.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">04 / Architecture</span>
+            <h2 class="case-section__heading">Statutory approval &amp; grievance loop</h2>
+          </div>
+          <div>
+            <pre class="case-arch-box">Guide / Property Owner ──▶ Submit Form 1 / Form 2 ──▶ District Identified
+                                                             │
+                                                             ▼
+                                                  Presiding DTO Review
+                                                ┌────────────┴────────────┐
+                                                ▼                         ▼
+                                            Approved                   Rejected
+                                                │                         │
+                                                ▼                         ▼
+                                     Published to Tourists             Resubmit
+                                                │
+                                                ▼
+                                     Book Service ──▶ Lodge Section 8 Grievance
+                                                            │
+                                                            ▼
+                                     routing_service.py locates Provider District DTO</pre>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">05 / Functionality</span>
+            <h2 class="case-section__heading">Core capabilities</h2>
+          </div>
+          <div>
+            <ul class="case-list">
+              <li>Role-dependent registration: tourists register without district lock-in, while guides and property owners bind to one of 35 seeded Assam districts.</li>
+              <li>Full Section 8 &amp; 9 grievance redressal workflow automatically routing complaints to the provider's district DTO with notification feeds.</li>
+              <li>Public discovery explorer across destinations, certified guides, and homestays with verified guest reviews.</li>
+              <li>Automated Pytest coverage verifying auth isolation, DTO approval/rejection/resubmission, bookings, and grievance chains.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">06 / Challenges</span>
+            <h2 class="case-section__heading">Engineering lessons</h2>
+          </div>
+          <div class="prose">
+            <p>
+              Separating business rules into a dedicated <code>services/</code> layer kept FastAPI routers concise while making multi-step statutory state transitions (such as DTO rejection followed by owner resubmission) straightforward to test with Pytest fixtures.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container">
+      <nav class="case-pagination" aria-label="Case study pagination">
+        <a href="edge-computing-simulation.html" class="case-pagination__link">
+          <span class="tech-label">Previous Case Study</span>
+          <span class="case-pagination__title">← 03 / Edge Computing Simulation</span>
+        </a>
+        <a href="exam-cell-management.html" class="case-pagination__link">
+          <span class="tech-label">Next Case Study</span>
+          <span class="case-pagination__title">05 / Exam Cell Management System →</span>
+        </a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="tech-label">Nilim Kumar Gogoi — Full Stack Developer</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="../index.html">Home</a>
+          <a href="../projects.html">Work</a>
+          <a href="../about.html">About</a>
+          <a href="../resume.html">Résumé</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+        <div class="footer-meta">
+          <span>&copy; <span id="current-year">2026</span> Nilim Kumar Gogoi. All rights reserved.</span>
+          <span>Handcrafted with HTML5, CSS3 &amp; Vanilla JS · Assam, India</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+</body>
+</html>

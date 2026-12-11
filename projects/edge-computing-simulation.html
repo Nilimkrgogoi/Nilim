@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edge Computing Simulation (EdgeScope) — Case Study | Nilim Kumar Gogoi</title>
+  <meta name="description" content="Case study for EdgeScope: discrete-event edge server simulation workbench built with FastAPI, SimPy, SQLite, Vanilla JS, and Chart.js.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/projects.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-bar">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="../index.html" class="nav-link">Home</a>
+          <a href="../projects.html" class="nav-link" aria-current="page">Work</a>
+          <a href="../about.html" class="nav-link">About</a>
+          <a href="../resume.html" class="nav-link">Résumé</a>
+          <a href="../index.html#contact" class="nav-link">Contact</a>
+        </nav>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <span>Menu</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+        </button>
+      </div>
+      <div class="nav-subbar">
+        <span class="tech-label nav-subbar__location"><span class="nav-subbar__marker" aria-hidden="true"></span>Based in Assam, India.</span>
+        <span class="tech-label nav-subbar__right">Case Study · 03</span>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <div class="container">
+        <nav class="mobile-drawer__list" aria-label="Mobile navigation">
+          <a href="../index.html" class="mobile-drawer__link"><span>Home</span><span class="tech-label">01</span></a>
+          <a href="../projects.html" class="mobile-drawer__link" aria-current="page"><span>Work</span><span class="tech-label">02</span></a>
+          <a href="../about.html" class="mobile-drawer__link"><span>About</span><span class="tech-label">03</span></a>
+          <a href="../resume.html" class="mobile-drawer__link"><span>Résumé</span><span class="tech-label">04</span></a>
+          <a href="../index.html#contact" class="mobile-drawer__link"><span>Contact</span><span class="tech-label">05</span></a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="case-breadcrumb">
+      <div class="container">
+        <a href="../projects.html" class="inline-link">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"></path><path d="m12 19-7-7 7-7"></path></svg>
+          <span>Back to All Projects</span>
+        </a>
+      </div>
+    </div>
+
+    <section class="case-hero">
+      <div class="container">
+        <div class="case-hero__top" data-reveal>
+          <span class="case-hero__num">Case Study 03</span>
+          <span class="tech-label">B.Tech Major Project · FastAPI / SimPy</span>
+        </div>
+        <h1 class="case-hero__title" data-reveal>Edge Computing Simulation (EdgeScope)</h1>
+        <p class="case-hero__summary" data-reveal>
+          A discrete-event simulation workbench investigating the "Effect of the Number of Edge Servers on Task Completion Time" for my 7th-semester CSE major project at Barak Valley Engineering College. Every metric is computed live from seeded SimPy executions with zero pre-computed mock data.
+        </p>
+        <div class="case-hero__actions" data-reveal>
+          <a href="https://github.com/Nilimkrgogoi/Edge_Computing" class="btn" target="_blank" rel="noopener noreferrer">
+            <span>View GitHub Repository</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <dl class="case-specs" data-reveal>
+        <div class="case-spec"><dt>Context</dt><dd>7th-Semester B.Tech Major Project</dd></div>
+        <div class="case-spec"><dt>Simulation Engine</dt><dd>Python · SimPy · Round Robin</dd></div>
+        <div class="case-spec"><dt>Web API &amp; DB</dt><dd>FastAPI · Stdlib sqlite3</dd></div>
+        <div class="case-spec"><dt>Testing</dt><dd>Pytest Unit &amp; API Suite</dd></div>
+      </dl>
+    </section>
+
+    <section class="case-body">
+      <div class="container">
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">01 / Problem</span>
+            <h2 class="case-section__heading">Reproducible edge scheduling study</h2>
+          </div>
+          <div class="prose">
+            <p>
+              Evaluating how adding edge servers changes makespan, turnaround time, waiting time, and server utilization requires repeatable workloads across multiple random seeds and arrival distributions—without depending on physical hardware clusters or opaque black-box results.
+            </p>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">02 / Solution</span>
+            <h2 class="case-section__heading">Deterministic workbench + replay</h2>
+          </div>
+          <div class="prose">
+            <p>
+              EdgeScope pairs a modular SimPy discrete-event engine with a FastAPI REST backend and a hand-crafted multi-page web frontend. Users configure server counts (1 to 1,000), task counts (1 to 10,000), MIPS speed, task size ranges, arrival patterns (simultaneous, uniform, Poisson), and random seeds, then inspect stored runs, replay task execution timelines, and run multi-seed comparison sweeps.
+            </p>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">03 / Technologies</span>
+            <h2 class="case-section__heading">Verified stack</h2>
+          </div>
+          <div>
+            <ul class="case-list">
+              <li><strong>SimPy &amp; Python:</strong> N independent capacity-1 FIFO server resources with Round Robin allocation (<code>i mod N</code>) and exact metric formulas (<code>P</code>, <code>C</code>, <code>W</code>, <code>T</code>, makespan <code>M</code>, throughput, utilization).</li>
+              <li><strong>FastAPI &amp; sqlite3:</strong> REST endpoints (<code>/api/simulate</code>, <code>/api/results</code>, <code>/api/compare</code>) backed by three normalized SQLite tables without ORM overhead.</li>
+              <li><strong>Vanilla JavaScript &amp; bundled Chart.js 4.4.4:</strong> Per-page scripts for live timeline scrubbing, dark/light themes, and offline-capable charts.</li>
+              <li><strong>Pytest Suite:</strong> Tests Round Robin wraparound, deterministic seeds, FIFO order, no server overlap, API 422 validation, and CSV exports.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">04 / Architecture</span>
+            <h2 class="case-section__heading">Engine &amp; web separation</h2>
+          </div>
+          <div>
+            <pre class="case-arch-box">Browser UI (Overview / Simulation / Results / Comparison)
+        │  POST /api/simulate   or   POST /api/compare
+        ▼
+FastAPI Validation (main.py + simulation/config.py limits)
+        │
+        ▼
+simulation/engine.py + scheduler.py (SimPy N FIFO Resources)
+        │
+        ├──▶ simulation/metrics.py (Turnaround, Makespan, Utilization)
+        └──▶ database/database.py (runs, task_records, comparisons in SQLite)
+        ▲
+        └── Replay reads stored timeline (independent of animation speed)</pre>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">05 / Functionality</span>
+            <h2 class="case-section__heading">Core capabilities</h2>
+          </div>
+          <div>
+            <ul class="case-list">
+              <li>Four integrated views: Overview, Simulation, Results, and Comparison.</li>
+              <li>One-click 360-run blueprint baseline sweep (servers 1, 2, 3, 5 × tasks 10, 50, 100 × 30 seeds) reporting sample mean, standard deviation, and speed-up.</li>
+              <li>CLI runner (<code>python -m experiments.run_experiments</code>) sharing the exact <code>simulation/experiment.py</code> sweep code with the web dashboard.</li>
+              <li>Searchable run history with per-task paginated timelines and CSV exports.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">06 / Challenges</span>
+            <h2 class="case-section__heading">Engineering lessons</h2>
+          </div>
+          <div class="prose">
+            <p>
+              Ensuring that timeline replay animations, scrubbing, or reduced-motion settings could never alter simulation metrics required executing the entire SimPy run synchronously on the backend first and storing the resulting timeline before the browser draws anything.
+            </p>
+            <p>
+              Enforcing identical workloads across arrival patterns for a given seed and bounding large multi-seed comparison sweeps (capped at 1,000,000 total task executions) kept both API latency and SQLite storage predictable.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container">
+      <nav class="case-pagination" aria-label="Case study pagination">
+        <a href="smart-attendance-system.html" class="case-pagination__link">
+          <span class="tech-label">Previous Case Study</span>
+          <span class="case-pagination__title">← 02 / Smart Attendance System</span>
+        </a>
+        <a href="assam-tourism.html" class="case-pagination__link">
+          <span class="tech-label">Next Case Study</span>
+          <span class="case-pagination__title">04 / Assam Tourism Portal →</span>
+        </a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="tech-label">Nilim Kumar Gogoi — Full Stack Developer</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="../index.html">Home</a>
+          <a href="../projects.html">Work</a>
+          <a href="../about.html">About</a>
+          <a href="../resume.html">Résumé</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+        <div class="footer-meta">
+          <span>&copy; <span id="current-year">2026</span> Nilim Kumar Gogoi. All rights reserved.</span>
+          <span>Handcrafted with HTML5, CSS3 &amp; Vanilla JS · Assam, India</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,563 @@
+/* ==========================================================================
+   HOMEPAGE STYLESHEET — css/home.css
+   Distinct editorial layouts per section while sharing global design tokens.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. HERO SECTION (Asymmetric 7/5 Split + Wireframe Artwork)
+   -------------------------------------------------------------------------- */
+.hero {
+  padding-block: clamp(3rem, 6.5vw, 5.5rem) clamp(4rem, 7vw, 6.5rem);
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.9fr);
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.hero__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--hairline-strong);
+  margin-bottom: 1.75rem;
+}
+
+.hero__status-dot {
+  width: 7px;
+  height: 7px;
+  background-color: var(--accent);
+  display: inline-block;
+  flex-shrink: 0;
+  animation: pulse-dot 2.4s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.85); }
+}
+
+.hero__name {
+  font-size: var(--text-display);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.15rem;
+}
+
+.hero__name-accent {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.hero__role {
+  font-family: var(--font-mono);
+  font-size: clamp(0.85rem, 1.3vw, 1rem);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.hero__role::before {
+  content: "";
+  width: 2.25rem;
+  height: 1px;
+  background-color: var(--accent);
+  flex-shrink: 0;
+}
+
+.hero__intro {
+  max-width: 52ch;
+  font-size: clamp(1.02rem, 1.4vw, 1.15rem);
+  color: var(--ink-muted);
+  margin-bottom: 2.25rem;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+}
+
+/* Geometric Wireframe Artwork Panel */
+.hero__artwork {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  border: 1px solid var(--hairline);
+}
+
+.hero__wireframe-meta {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.35rem 0.75rem;
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.hero__wireframe-meta .tech-label {
+  white-space: nowrap;
+}
+
+.wireframe-svg {
+  width: 100%;
+  max-width: 360px;
+  aspect-ratio: 1 / 1;
+  overflow: visible;
+}
+
+.wireframe-svg .wf-ring-outer {
+  transform-origin: 180px 180px;
+  animation: wf-rotate-cw 38s linear infinite;
+}
+
+.wireframe-svg .wf-ring-inner {
+  transform-origin: 180px 180px;
+  animation: wf-rotate-ccw 26s linear infinite;
+}
+
+.wireframe-svg .wf-diamond {
+  transform-origin: 180px 180px;
+  transition: transform 320ms var(--ease-editorial);
+}
+
+@keyframes wf-rotate-cw {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes wf-rotate-ccw {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+.hero__wireframe-caption {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 0.75rem;
+  margin-top: 0.75rem;
+  border-top: 1px solid var(--hairline);
+}
+
+/* --------------------------------------------------------------------------
+   2. BRIEF INTRODUCTION (Lead & Margin Asymmetric Layout)
+   -------------------------------------------------------------------------- */
+.intro-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.85fr) minmax(0, 1.45fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+}
+
+.intro-lead {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.5vw, 2.05rem);
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1.28;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-top: 0.85rem;
+}
+
+.facts-ledger {
+  margin-top: 2.25rem;
+  border-top: 1px solid var(--hairline-strong);
+}
+
+.facts-ledger__row {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 0.75rem 1.5rem;
+  padding-block: 0.95rem;
+  border-bottom: 1px solid var(--hairline);
+  align-items: baseline;
+}
+
+.facts-ledger__label {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-subtle);
+}
+
+.facts-ledger__value {
+  font-size: var(--text-sm);
+  color: var(--ink);
+}
+
+/* --------------------------------------------------------------------------
+   3. FEATURED PROJECTS EXHIBITION (Typographic Editorial Catalog)
+   -------------------------------------------------------------------------- */
+.exhibition-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--hairline-strong);
+}
+
+.exhibit-item {
+  display: grid;
+  grid-template-columns: minmax(200px, 0.72fr) minmax(0, 1.5fr);
+  gap: 1.25rem 3rem;
+  align-items: start;
+  padding-block: clamp(2.25rem, 4vw, 3.25rem);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.exhibit-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.exhibit-item__aside {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.exhibit-item__body {
+  min-width: 0;
+}
+
+.exhibit-item__index {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.exhibit-item__num {
+  font-family: var(--font-serif);
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.exhibit-item__title {
+  font-size: clamp(1.65rem, 2.7vw, 2.35rem);
+  margin-bottom: 0.75rem;
+  transition: color var(--dur-fast) ease;
+}
+
+.exhibit-item__title a:hover {
+  color: var(--accent);
+}
+
+.exhibit-item__summary {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  margin-bottom: 1.25rem;
+}
+
+.exhibit-item__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1.5rem;
+}
+
+.exhibit-item__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+}
+
+.exhibition-footer {
+  margin-top: clamp(2.5rem, 4vw, 3.5rem);
+  padding-top: 2rem;
+  border-top: 1px solid var(--hairline-strong);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* --------------------------------------------------------------------------
+   4. TECHNICAL SKILLS INDEX (6-Row Editorial Specimen Ledger)
+   -------------------------------------------------------------------------- */
+.skills-ledger {
+  border-top: 1px solid var(--hairline-strong);
+}
+
+.skill-row {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.9fr) minmax(0, 1.6fr);
+  gap: 1rem 2.5rem;
+  padding: 1.5rem 0.75rem;
+  border-bottom: 1px solid var(--hairline);
+  align-items: center;
+  position: relative;
+  transition: background-color var(--dur-fast) ease;
+}
+
+.skill-row::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: var(--accent);
+  transform: scaleY(0);
+  transition: transform var(--dur-mid) var(--ease-editorial);
+}
+
+.skill-row:hover {
+  background-color: var(--surface-hover);
+}
+
+.skill-row:hover::before {
+  transform: scaleY(1);
+}
+
+.skill-row__category {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.skill-row__icon {
+  width: 20px;
+  height: 20px;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.skill-row__title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.skill-row__items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  align-items: center;
+}
+
+.skill-item {
+  font-size: var(--text-sm);
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.skill-item::after {
+  content: "/";
+  color: var(--ink-subtle);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  margin-left: 0.75rem;
+}
+
+.skill-item:last-child::after {
+  content: none;
+}
+
+/* --------------------------------------------------------------------------
+   5. EDUCATION & EXPERIENCE SNAPSHOT (Newspaper 2-Column Layout)
+   -------------------------------------------------------------------------- */
+.journey-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.journey-col__heading {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--accent);
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--ink);
+  margin-bottom: 1.5rem;
+}
+
+.ledger-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.ledger-entry {
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.ledger-entry:last-child {
+  margin-bottom: 0;
+}
+
+.ledger-entry__period {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--ink-subtle);
+  margin-bottom: 0.35rem;
+  display: block;
+}
+
+.ledger-entry__title {
+  font-family: var(--font-serif);
+  font-size: 1.28rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.ledger-entry__org {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 0.5rem;
+}
+
+.ledger-entry__desc {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+}
+
+.journey-cta {
+  margin-top: 2.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   6. CONTACT SECTION (Typography-Focused Closing Band)
+   -------------------------------------------------------------------------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.contact__headline {
+  font-size: clamp(2.6rem, 5.5vw, 4.6rem);
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  margin-bottom: 1.25rem;
+}
+
+.contact__note {
+  max-width: 46ch;
+  color: var(--ink-muted);
+  font-size: var(--text-base);
+}
+
+.contact-links {
+  border-top: 1px solid var(--hairline-strong);
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.15rem;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.contact-row__left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+.contact-row__value {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+  transition: color var(--dur-fast) ease;
+}
+
+.contact-row a:hover .contact-row__value,
+.contact-row__value:hover {
+  color: var(--accent);
+}
+
+.contact-row__actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.copy-btn {
+  min-height: 36px;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--hairline-strong);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: background-color var(--dur-fast) ease, border-color var(--dur-fast) ease;
+}
+
+.copy-btn:hover {
+  background-color: var(--bg);
+  border-color: var(--ink);
+}
+
+/* --------------------------------------------------------------------------
+   7. RESPONSIVE ADJUSTMENTS
+   -------------------------------------------------------------------------- */
+@media (max-width: 960px) {
+  .hero__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__artwork {
+    max-width: 440px;
+  }
+
+  .intro-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .exhibit-item {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .skill-row {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .journey-columns,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .facts-ledger__row {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .skill-item::after {
+    margin-left: 0.45rem;
+  }
+}

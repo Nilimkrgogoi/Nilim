@@ -1,197 +1,805 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portfolio of Nilim Kumar Gogoi | Full Stack Developer | Python Developer | Data Analyst">
-<title>Nilim Kumar Gogoi | Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nilim Kumar Gogoi — Full Stack Developer</title>
+  <meta name="description" content="Personal portfolio of Nilim Kumar Gogoi, a Full Stack Developer and final-year B.Tech Computer Science Engineering student based in Assam, India.">
+  <meta name="author" content="Nilim Kumar Gogoi">
+  <meta property="og:title" content="Nilim Kumar Gogoi — Full Stack Developer">
+  <meta property="og:description" content="Editorial portfolio featuring web systems, Python automation, simulation tools, and frontend experiments.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Playfair Display (Headings), Inter (Body), JetBrains Mono (Technical Labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<header class="nav" id="top">
-  <a href="#home" class="logo">Nilim.</a>
-  <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
-  <nav id="menu">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#journey">Journey</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <a class="btn btn-sm" href="NilimkrgogoiResume.pdf" target="_blank" rel="noopener">Resume</a>
-</header>
+  <!-- =======================================================================
+       NAVIGATION HEADER
+       ======================================================================= -->
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-bar">
 
-<main>
-<!-- HERO -->
-<section class="hero" id="home">
-  <div class="hero-text">
-    <p class="hello">Hello, I'm</p>
-    <h1>Nilim<br>Kumar Gogoi</h1>
-    <p class="role">I'm a <span id="typed"></span><span class="cursor">|</span></p>
-    <p class="lead">A Computer Science Engineering student passionate about Full Stack Development, Python, Networking and Cyber Security.</p>
-    <div class="actions">
-      <a class="btn" href="#projects">View projects</a>
-      <a class="btn btn-ghost" href="#contact">Hire me</a>
-    </div>
-    <div class="socials">
-      <a href="https://github.com/Nilimkrgogoi" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://linkedin.com/in/nilimkrgogoi" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://instagram.com/nilimkrgogoi" target="_blank" rel="noopener">Instagram</a>
-      <a href="mailto:nilimkumargogoi03@gmail.com">Email</a>
-    </div>
-  </div>
-  <div class="hero-photo">
-    <div class="arch"><img src="Profile.jpg" alt="Nilim Kumar Gogoi" onerror="this.style.display='none'"></div>
-  </div>
-</section>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link" aria-current="page">Home</a>
+          <a href="projects.html" class="nav-link">Work</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="resume.html" class="nav-link">Résumé</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
 
-<!-- ABOUT -->
-<section class="section" id="about">
-  <h2>Software developer</h2>
-  <div class="about-grid">
-    <div class="prose">
-      <p>I'm <strong>Nilim Kumar Gogoi</strong>, a final-year Computer Science Engineering student from Assam.</p>
-      <p>I enjoy building modern websites, Python automation tools, dashboards and data-driven applications.</p>
-      <p>Right now I'm focusing on Full Stack Development, Python, AI &amp; Machine Learning while preparing for my software engineering career.</p>
-    </div>
-    <dl class="facts">
-      <div><dt>Education</dt><dd>B.Tech CSE, final year</dd></div>
-      <div><dt>Projects</dt><dd>10+ projects built</dd></div>
-      <div><dt>Internships</dt><dd>Python, AI/ML, IoT and Web Development</dd></div>
-      <div><dt>Location</dt><dd>Guwahati, Assam, India</dd></div>
-    </dl>
-  </div>
-  <div class="stats">
-    <div><span class="count" data-to="10" data-suffix="+">0</span><small>Projects completed</small></div>
-    <div><span class="count" data-to="4">0</span><small>Internships</small></div>
-    <div><span class="count" data-to="8" data-suffix="+">0</span><small>Technologies</small></div>
-    <div><span class="count" data-to="2027" data-plain="1">0</span><small>B.Tech graduation</small></div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section class="section alt" id="skills">
-  <h2>Technologies I use</h2>
-  <div class="skills">
-    <div class="skill" data-level="95"><div class="skill-head"><span>Python</span><b>95%</b></div><div class="bar"><i></i></div></div>
-    <div class="skill" data-level="98"><div class="skill-head"><span>HTML</span><b>98%</b></div><div class="bar"><i></i></div></div>
-    <div class="skill" data-level="95"><div class="skill-head"><span>CSS</span><b>95%</b></div><div class="bar"><i></i></div></div>
-    <div class="skill" data-level="88"><div class="skill-head"><span>JavaScript</span><b>88%</b></div><div class="bar"><i></i></div></div>
-    <div class="skill" data-level="90"><div class="skill-head"><span>Bootstrap</span><b>90%</b></div><div class="bar"><i></i></div></div>
-    <div class="skill" data-level="95"><div class="skill-head"><span>Excel</span><b>95%</b></div><div class="bar"><i></i></div></div>
-    <div class="skill" data-level="85"><div class="skill-head"><span>PHP</span><b>85%</b></div><div class="bar"><i></i></div></div>
-    <div class="skill" data-level="85"><div class="skill-head"><span>MySQL</span><b>85%</b></div><div class="bar"><i></i></div></div>
-    <div class="skill" data-level="85"><div class="skill-head"><span>Networking</span><b>85%</b></div><div class="bar"><i></i></div></div>
-  </div>
-
-  <h3 class="sub">What I can do</h3>
-  <p class="intro">I build modern websites, Python automation tools, dashboards and data-driven solutions that help businesses and individuals grow.</p>
-  <div class="services">
-    <article><h4>Web development</h4><p>Responsive websites using HTML, CSS, JavaScript, Bootstrap, PHP and MySQL.</p></article>
-    <article><h4>Python development</h4><p>Automation scripts, desktop applications, APIs and data processing using Python.</p></article>
-    <article><h4>Networking</h4><p>Network fundamentals, cloud infrastructure basics and cyber security practice.</p></article>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section class="section" id="projects">
-  <h2>Featured projects</h2>
-  <p class="intro">Projects from my internships and personal learning.</p>
-  <div class="projects">
-    <article class="project">
-      <img src="project1.jpg" alt="Exam Cell Management System" onerror="this.style.display='none'">
-      <div class="p-body">
-        <h3>Exam Cell Management System</h3>
-        <p>A complete web-based system built with PHP, MySQL, Bootstrap and JavaScript to manage examination records efficiently.</p>
-        <ul class="tags"><li>PHP</li><li>MySQL</li><li>Bootstrap</li><li>JavaScript</li></ul>
-        <a href="https://github.com/Nilimkrgogoi/Exam-cell-management-system-" target="_blank" rel="noopener">View on GitHub</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu">
+          <span>Menu</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
       </div>
-    </article>
-    <article class="project">
-      <img src="project2.jpeg" alt="Smart Home Security System" onerror="this.style.display='none'">
-      <div class="p-body">
-        <h3>Smart Home Security System</h3>
-        <p>IoT-based home security project built on Arduino with motion detection and sensor monitoring.</p>
-        <ul class="tags"><li>Arduino</li><li>C/C++</li><li>IoT</li><li>Sensors</li></ul>
-        <a href="https://github.com/Nilimkrgogoi/Smart-Home-Security-System" target="_blank" rel="noopener">View on GitHub</a>
-      </div>
-    </article>
-    <article class="project">
-      <img src="portfolio.jpg" alt="Developer Portfolio" onerror="this.style.display='none'">
-      <div class="p-body">
-        <h3>Developer Portfolio</h3>
-        <p>A responsive portfolio built with HTML, CSS and JavaScript, with animated sections and a clean layout.</p>
-        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-        <a href="https://github.com/Nilimkrgogoi" target="_blank" rel="noopener">View on GitHub</a>
-      </div>
-    </article>
-    <article class="project">
-      <img src="Project4.jpg" alt="Smart Attendance System" onerror="this.style.display='none'">
-      <div class="p-body">
-        <h3>Smart Attendance System</h3>
-        <p>A Streamlit app that uses QR code scanning and face recognition to automate employee check-in and check-out, with attendance reports and admin management.</p>
-        <ul class="tags"><li>Python</li><li>Streamlit</li><li>OpenCV</li><li>JavaScript</li></ul>
-        <a href="https://github.com/Nilimkrgogoi/smart_attendance_system" target="_blank" rel="noopener">View on GitHub</a>
-      </div>
-    </article>
-  </div>
-</section>
 
-<!-- JOURNEY -->
-<section class="section alt" id="journey">
-  <h2>Education &amp; experience</h2>
-  <ol class="timeline">
-    <li><time>2021 – 2024</time><h3>Diploma in Computer Engineering</h3><p>Hands-on experience in programming, networking, Java and databases.</p></li>
-    <li><time>2023</time><h3>Python Internship, AMTRON</h3><p>Python fundamentals, automation scripts and practical programming exercises.</p></li>
-    <li><time>2023</time><h3>IoT Internship, NIELIT</h3><p>Built Arduino-based IoT projects including smart home automation and sensor integration.</p></li>
-    <li><time>2024</time><h3>Web Development Internship</h3><p>Developed responsive websites using HTML, CSS, Bootstrap, PHP and MySQL.</p></li>
-    <li><time>2024 – 2027</time><h3>B.Tech in Computer Science Engineering</h3><p>Specialising in Full Stack Development, AI and Data Science.</p></li>
-    <li><time>2025</time><h3>AI &amp; ML Internship</h3><p>Machine Learning, data analysis, Pandas, NumPy and Scikit-learn.</p></li>
-    <li><time>2026</time><h3>IT Intern, DITEC, Government of Assam</h3>
-      <p>Studied e-Governance platforms including eOffice, ePrastuti, RoW Portal, Aadhaar AUA/KUA, Government Email Services and ASDC. Gained exposure to cloud infrastructure, networking, cyber security and digital governance. Visited the Assam Legislative Assembly to learn how the National e-Vidhan Application (NeVA) is used. Prepared technical documentation and internship reports.</p></li>
-    <li><time>Present</time><h3>Learning networking and cyber security</h3><p>Studying the fundamentals and working on real-life projects.</p></li>
-  </ol>
-
-  <h3 class="sub">Certifications</h3>
-  <div class="certs">
-    <div><b>Python Programming</b><span>AMTRON Internship Certificate</span></div>
-    <div><b>Web Development</b><span>Prism Infosys Internship</span></div>
-    <div><b>AI &amp; Machine Learning</b><span>Gauhati University Internship</span></div>
-    <div><b>Internet of Things</b><span>NIELIT Internship</span></div>
-    <div><b>IT Intern</b><span>DITEC, Government of Assam</span></div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="section contact" id="contact">
-  <div class="contact-wrap">
-    <div>
-      <h2>Let's work together</h2>
-      <p class="intro">I'm available for freelance projects, internships and full-time roles. Send me a message and I'll reply by email.</p>
-      <dl class="facts light">
-        <div><dt>Email</dt><dd><a href="mailto:nilimkumargogoi03@gmail.com">nilimkumargogoi03@gmail.com</a></dd></div>
-        <div><dt>Location</dt><dd>Guwahati, Assam, India</dd></div>
-        <div><dt>Find me on</dt><dd><a href="https://github.com/Nilimkrgogoi" target="_blank" rel="noopener">GitHub</a>, <a href="https://linkedin.com/in/nilimkrgogoi" target="_blank" rel="noopener">LinkedIn</a>, <a href="https://instagram.com/nilimkrgogoi" target="_blank" rel="noopener">Instagram</a></dd></div>
-      </dl>
+      <!-- Technical location label directly below the navigation divider -->
+      <div class="nav-subbar">
+        <span class="tech-label nav-subbar__location">
+          <span class="nav-subbar__marker" aria-hidden="true"></span>
+          Based in Assam, India.
+        </span>
+        <span class="tech-label nav-subbar__right">B.Tech CSE · Edition 2026</span>
+      </div>
     </div>
-    <form id="contact-form">
-      <label>Your name<input type="text" id="name" required></label>
-      <label>Your email<input type="email" id="email" required></label>
-      <label>Message<textarea id="message" rows="5" required></textarea></label>
-      <button class="btn btn-light" type="submit">Send message</button>
-      <p class="form-note" id="form-note" role="status"></p>
-    </form>
-  </div>
-</section>
-</main>
 
-<footer>© <span id="year"></span> <b>Nilim Kumar Gogoi</b>. All rights reserved.</footer>
+    <!-- Responsive Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <div class="container">
+        <nav class="mobile-drawer__list" aria-label="Mobile navigation">
+          <a href="index.html" class="mobile-drawer__link" aria-current="page">
+            <span>Home</span>
+            <span class="tech-label">01</span>
+          </a>
+          <a href="projects.html" class="mobile-drawer__link">
+            <span>Work</span>
+            <span class="tech-label">02</span>
+          </a>
+          <a href="about.html" class="mobile-drawer__link">
+            <span>About</span>
+            <span class="tech-label">03</span>
+          </a>
+          <a href="resume.html" class="mobile-drawer__link">
+            <span>Résumé</span>
+            <span class="tech-label">04</span>
+          </a>
+          <a href="#contact" class="mobile-drawer__link">
+            <span>Contact</span>
+            <span class="tech-label">05</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
 
-<script src="script.js"></script>
+  <main id="main-content">
+    <!-- =====================================================================
+         1. HERO SECTION (Asymmetric Typography + Geometric Wireframe SVG)
+         ===================================================================== -->
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content" data-reveal>
+            <div class="hero__status">
+              <span class="hero__status-dot" aria-hidden="true"></span>
+              <span class="tech-label">Available for internships &amp; full-stack roles</span>
+            </div>
+
+            <h1 id="hero-name" class="hero__name">
+              Nilim<br>Kumar Gogoi<span class="hero__name-accent">.</span>
+            </h1>
+
+            <p class="hero__role">Full Stack Developer</p>
+
+            <p class="hero__intro">
+              Final-year Computer Science &amp; Engineering student building structured web applications, Python automation tools, relational database systems, and clean user interfaces.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#featured-work" class="btn">
+                <span>Explore My Work</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+
+          <a href="resume.html" class="btn btn--outline">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
+              <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+              <path d="M10 9H8"></path>
+              <path d="M16 13H8"></path>
+              <path d="M16 17H8"></path>
+            </svg>
+            <span>Résumé</span>
+          </a>
+            </div>
+          </div>
+
+          <!-- Custom Abstract Geometric Wireframe Artwork (SVG + subtle JS/CSS motion) -->
+          <aside class="hero__artwork" aria-label="Geometric wireframe illustration">
+            <div class="hero__wireframe-meta">
+              <span class="tech-label">FIG. 01 / TOPOLOGY</span>
+              <span class="tech-label tech-label--accent">26.14° N, 91.73° E</span>
+            </div>
+
+            <svg
+              class="wireframe-svg"
+              id="hero-wireframe"
+              viewBox="0 0 360 360"
+              role="img"
+              aria-label="Abstract geometric wireframe lattice">
+              <!-- Outer reference grid & crosshairs -->
+              <line x1="180" y1="16" x2="180" y2="344" stroke="#20221E" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 4" />
+              <line x1="16" y1="180" x2="344" y2="180" stroke="#20221E" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 4" />
+              <rect x="44" y="44" width="272" height="272" fill="none" stroke="#20221E" stroke-opacity="0.22" stroke-width="1" />
+
+              <!-- Slowly rotating outer octagon wireframe -->
+              <g class="wf-ring-outer">
+                <polygon
+                  points="180,32 285,75 328,180 285,285 180,328 75,285 32,180 75,75"
+                  fill="none"
+                  stroke="#20221E"
+                  stroke-width="1.15"
+                  stroke-opacity="0.82" />
+                <circle cx="180" cy="32" r="3" fill="#B94E32" />
+                <circle cx="328" cy="180" r="3" fill="#20221E" />
+                <circle cx="180" cy="328" r="3" fill="#B94E32" />
+                <circle cx="32" cy="180" r="3" fill="#20221E" />
+              </g>
+
+              <!-- Counter-rotating middle hex wireframe -->
+              <g class="wf-ring-inner">
+                <polygon
+                  points="180,68 277,124 277,236 180,292 83,236 83,124"
+                  fill="none"
+                  stroke="#B94E32"
+                  stroke-width="1.2"
+                  stroke-opacity="0.85" />
+                <line x1="180" y1="68" x2="180" y2="292" stroke="#20221E" stroke-opacity="0.2" stroke-width="1" />
+                <line x1="83" y1="124" x2="277" y2="236" stroke="#20221E" stroke-opacity="0.2" stroke-width="1" />
+                <line x1="277" y1="124" x2="83" y2="236" stroke="#20221E" stroke-opacity="0.2" stroke-width="1" />
+              </g>
+
+              <!-- Pointer-responsive central diamond prism -->
+              <g class="wf-diamond" id="wireframe-core">
+                <polygon
+                  points="180,108 252,180 180,252 108,180"
+                  fill="none"
+                  stroke="#20221E"
+                  stroke-width="1.35" />
+                <circle cx="180" cy="180" r="36" fill="none" stroke="#20221E" stroke-opacity="0.45" stroke-width="1" />
+                <circle cx="180" cy="180" r="4.5" fill="#B94E32" />
+              </g>
+            </svg>
+
+            <div class="hero__wireframe-caption">
+              <span class="tech-label">SYSTEMS · WEB · DATA</span>
+              <span class="tech-label">INDEX 01—06</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         2. BRIEF INTRODUCTION (Lead & Margin Editorial Layout)
+         ===================================================================== -->
+    <section class="section section--ruled" id="overview" aria-labelledby="overview-heading">
+      <div class="container">
+        <div class="intro-grid">
+          <div data-reveal>
+            <span class="tech-label tech-label--accent">00 / Introduction</span>
+            <h2 id="overview-heading" class="sr-only">Brief Introduction</h2>
+            <p class="intro-lead">
+              Turning complex workflows into calm, reliable software.
+            </p>
+          </div>
+
+          <div data-reveal>
+            <div class="prose">
+              <p>
+                I am <strong>Nilim Kumar Gogoi</strong>, a final-year B.Tech Computer Science &amp; Engineering student at Barak Valley Engineering College, building on a Diploma in CSE from Nalbari Polytechnic.
+              </p>
+              <p>
+                Across my academic work and internships with DITEC (Government of Assam), Gauhati University, PRISM Infosystems, NIELIT, and AMTRON, I have focused on full-stack web portals, FastAPI and Streamlit tools, relational database design, and practical networking and cybersecurity fundamentals.
+              </p>
+            </div>
+
+            <dl class="facts-ledger">
+              <div class="facts-ledger__row">
+                <dt class="facts-ledger__label">Education</dt>
+                <dd class="facts-ledger__value">B.Tech in Computer Science &amp; Engineering (2024–2027) · Diploma in CSE (2021–2024)</dd>
+              </div>
+              <div class="facts-ledger__row">
+                <dt class="facts-ledger__label">Primary Focus</dt>
+                <dd class="facts-ledger__value">Full Stack Web Development, Python Systems, Relational Databases</dd>
+              </div>
+              <div class="facts-ledger__row">
+                <dt class="facts-ledger__label">Location</dt>
+                <dd class="facts-ledger__value">Guwahati / Lakhimpur, Assam, India</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. FEATURED PROJECTS EXHIBITION
+         ===================================================================== -->
+    <section class="section section--ruled" id="featured-work" aria-labelledby="work-heading">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <div>
+            <div class="section-header__kicker">
+              <span class="tech-label tech-label--accent">01 / Exhibition</span>
+              <span class="tech-label">Selected Works</span>
+            </div>
+            <h2 id="work-heading" class="section-header__title">Featured Projects</h2>
+          </div>
+          <p class="section-header__aside">
+            A curated exhibition of full-stack applications, civic portals, computer vision tools, and discrete-event simulations built from scratch.
+          </p>
+        </header>
+
+        <div class="exhibition-list">
+          <!-- Project 01: Digital Seva Assam -->
+          <article class="exhibit-item" data-reveal>
+            <div class="exhibit-item__aside">
+              <div class="exhibit-item__index">
+                <span class="exhibit-item__num">01</span>
+                <span class="tech-label">Civic Portal · PHP / PostgreSQL</span>
+              </div>
+            </div>
+
+            <div class="exhibit-item__body">
+              <h3 class="exhibit-item__title">
+                <a href="projects/digital-sewa-assam.html">Digital Seva Assam</a>
+              </h3>
+
+              <p class="exhibit-item__summary">
+                Citizen service facilitation portal supporting 26+ Assam digital services, multi-step applications, unique tracking IDs (DSA-YYYY-XXXXXX), document verification, and an admin management dashboard containerized with Docker.
+              </p>
+
+              <ul class="exhibit-item__tags" aria-label="Technologies used">
+                <li class="tag">PHP 8.4</li>
+                <li class="tag">PostgreSQL / Supabase</li>
+                <li class="tag">JavaScript</li>
+                <li class="tag">HTML5 / CSS3</li>
+                <li class="tag">Docker</li>
+              </ul>
+
+              <div class="exhibit-item__actions">
+                <a href="projects/digital-sewa-assam.html" class="inline-link">
+                  <span>Read Case Study</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </a>
+                <a href="https://github.com/Nilimkrgogoi/digital-sewa-assam" class="inline-link" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 7h10v10"></path>
+                    <path d="M7 17 17 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: Smart Attendance System -->
+          <article class="exhibit-item" data-reveal>
+            <div class="exhibit-item__aside">
+              <div class="exhibit-item__index">
+                <span class="exhibit-item__num">02</span>
+                <span class="tech-label">Computer Vision · Streamlit / OpenCV</span>
+              </div>
+            </div>
+
+            <div class="exhibit-item__body">
+              <h3 class="exhibit-item__title">
+                <a href="projects/smart-attendance-system.html">Smart Attendance System</a>
+              </h3>
+
+              <p class="exhibit-item__summary">
+                Browser-based employee check-in and check-out platform pairing 12-digit QR identification with OpenCV Haar-cascade face recognition, enforced time-window checks, photo audit logs, and CSV attendance reporting.
+              </p>
+
+              <ul class="exhibit-item__tags" aria-label="Technologies used">
+                <li class="tag">Python</li>
+                <li class="tag">Streamlit</li>
+                <li class="tag">OpenCV</li>
+                <li class="tag">SQLite</li>
+                <li class="tag">QR Decoding</li>
+              </ul>
+
+              <div class="exhibit-item__actions">
+                <a href="projects/smart-attendance-system.html" class="inline-link">
+                  <span>Read Case Study</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </a>
+                <a href="https://github.com/Nilimkrgogoi/smart_attendance_system" class="inline-link" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 7h10v10"></path>
+                    <path d="M7 17 17 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03: Edge Computing Simulation -->
+          <article class="exhibit-item" data-reveal>
+            <div class="exhibit-item__aside">
+              <div class="exhibit-item__index">
+                <span class="exhibit-item__num">03</span>
+                <span class="tech-label">Major Project · FastAPI / SimPy</span>
+              </div>
+            </div>
+
+            <div class="exhibit-item__body">
+              <h3 class="exhibit-item__title">
+                <a href="projects/edge-computing-simulation.html">Edge Computing Simulation</a>
+              </h3>
+
+              <p class="exhibit-item__summary">
+                Discrete-event simulation workbench (EdgeScope) analysing how edge server count affects task completion time under Round Robin allocation, featuring timeline replay, multi-seed comparison sweeps, and CSV exports.
+              </p>
+
+              <ul class="exhibit-item__tags" aria-label="Technologies used">
+                <li class="tag">FastAPI</li>
+                <li class="tag">SimPy</li>
+                <li class="tag">SQLite</li>
+                <li class="tag">JavaScript</li>
+                <li class="tag">Chart.js</li>
+              </ul>
+
+              <div class="exhibit-item__actions">
+                <a href="projects/edge-computing-simulation.html" class="inline-link">
+                  <span>Read Case Study</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </a>
+                <a href="https://github.com/Nilimkrgogoi/Edge_Computing" class="inline-link" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 7h10v10"></path>
+                    <path d="M7 17 17 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 04: Assam Tourism Portal -->
+          <article class="exhibit-item" data-reveal>
+            <div class="exhibit-item__aside">
+              <div class="exhibit-item__index">
+                <span class="exhibit-item__num">04</span>
+                <span class="tech-label">Governance Platform · FastAPI / RBAC</span>
+              </div>
+            </div>
+
+            <div class="exhibit-item__body">
+              <h3 class="exhibit-item__title">
+                <a href="projects/assam-tourism.html">Assam Tourism Portal</a>
+              </h3>
+
+              <p class="exhibit-item__summary">
+                Statutory tourism management system built around the Assam Tourism Act, 2024 covering all 35 districts, five role-based workflows, District Tourism Officer approvals, Section 8 grievance tracking, and bilingual English/Assamese support.
+              </p>
+
+              <ul class="exhibit-item__tags" aria-label="Technologies used">
+                <li class="tag">FastAPI</li>
+                <li class="tag">SQLAlchemy</li>
+                <li class="tag">Jinja2</li>
+                <li class="tag">SQLite</li>
+                <li class="tag">Pytest</li>
+              </ul>
+
+              <div class="exhibit-item__actions">
+                <a href="projects/assam-tourism.html" class="inline-link">
+                  <span>Read Case Study</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </a>
+                <a href="https://github.com/Nilimkrgogoi/assam_tourism_demo" class="inline-link" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 7h10v10"></path>
+                    <path d="M7 17 17 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="exhibition-footer" data-reveal>
+          <span class="tech-label">Showing 04 of 06 documented builds</span>
+          <a href="projects.html" class="btn btn--outline">
+            <span>View All Projects &amp; Case Studies</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. TECHNICAL SKILLS INDEX (Editorial Ledger — No Percentage Bars)
+         ===================================================================== -->
+    <section class="section section--ruled" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <div>
+            <div class="section-header__kicker">
+              <span class="tech-label tech-label--accent">02 / Technical Index</span>
+              <span class="tech-label">Verified Stack</span>
+            </div>
+            <h2 id="skills-heading" class="section-header__title">Technical Skills</h2>
+          </div>
+          <p class="section-header__aside">
+            Technologies applied across academic engineering, internship deliverables, and production-minded prototypes.
+          </p>
+        </header>
+
+        <div class="skills-ledger" data-reveal>
+          <!-- 1. Frontend development -->
+          <div class="skill-row">
+            <div class="skill-row__category">
+              <svg class="icon skill-row__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path>
+                <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"></path>
+                <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"></path>
+              </svg>
+              <h3 class="skill-row__title">Frontend development</h3>
+            </div>
+            <ul class="skill-row__items">
+              <li class="skill-item">HTML5</li>
+              <li class="skill-item">CSS3</li>
+              <li class="skill-item">JavaScript (ES6+)</li>
+              <li class="skill-item">Bootstrap</li>
+              <li class="skill-item">React.js (fundamentals)</li>
+              <li class="skill-item">Jinja2 Templates</li>
+            </ul>
+          </div>
+
+          <!-- 2. Backend development -->
+          <div class="skill-row">
+            <div class="skill-row__category">
+              <svg class="icon skill-row__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect>
+                <rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect>
+                <line x1="6" x2="6.01" y1="6" y2="6"></line>
+                <line x1="6" x2="6.01" y1="18" y2="18"></line>
+              </svg>
+              <h3 class="skill-row__title">Backend development</h3>
+            </div>
+            <ul class="skill-row__items">
+              <li class="skill-item">FastAPI</li>
+              <li class="skill-item">PHP</li>
+              <li class="skill-item">Streamlit</li>
+              <li class="skill-item">Node.js &amp; Express.js (learning)</li>
+              <li class="skill-item">REST APIs &amp; JSON</li>
+              <li class="skill-item">SimPy &amp; OpenCV</li>
+            </ul>
+          </div>
+
+          <!-- 3. Databases -->
+          <div class="skill-row">
+            <div class="skill-row__category">
+              <svg class="icon skill-row__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                <path d="M3 12a9 3 0 0 0 18 0"></path>
+              </svg>
+              <h3 class="skill-row__title">Databases</h3>
+            </div>
+            <ul class="skill-row__items">
+              <li class="skill-item">MySQL</li>
+              <li class="skill-item">SQLite</li>
+              <li class="skill-item">PostgreSQL / Supabase</li>
+              <li class="skill-item">Firebase</li>
+              <li class="skill-item">Relational Schema Design</li>
+            </ul>
+          </div>
+
+          <!-- 4. Programming languages -->
+          <div class="skill-row">
+            <div class="skill-row__category">
+              <svg class="icon skill-row__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m18 16 4-4-4-4"></path>
+                <path d="m6 8-4 4 4 4"></path>
+                <path d="m14.5 4-5 16"></path>
+              </svg>
+              <h3 class="skill-row__title">Programming languages</h3>
+            </div>
+            <ul class="skill-row__items">
+              <li class="skill-item">Python</li>
+              <li class="skill-item">JavaScript</li>
+              <li class="skill-item">PHP</li>
+              <li class="skill-item">SQL</li>
+              <li class="skill-item">Java</li>
+              <li class="skill-item">C &amp; C++</li>
+            </ul>
+          </div>
+
+          <!-- 5. Development tools -->
+          <div class="skill-row">
+            <div class="skill-row__category">
+              <svg class="icon skill-row__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <polyline points="4 17 10 11 4 5"></polyline>
+                <line x1="12" x2="20" y1="19" y2="19"></line>
+              </svg>
+              <h3 class="skill-row__title">Development tools</h3>
+            </div>
+            <ul class="skill-row__items">
+              <li class="skill-item">Git &amp; GitHub</li>
+              <li class="skill-item">VS Code</li>
+              <li class="skill-item">Linux (Ubuntu)</li>
+              <li class="skill-item">Postman</li>
+              <li class="skill-item">Figma</li>
+              <li class="skill-item">Microsoft Excel</li>
+              <li class="skill-item">Arduino IDE</li>
+            </ul>
+          </div>
+
+          <!-- 6. Deployment and hosting -->
+          <div class="skill-row">
+            <div class="skill-row__category">
+              <svg class="icon skill-row__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                <path d="M2 12h20"></path>
+              </svg>
+              <h3 class="skill-row__title">Deployment and hosting</h3>
+            </div>
+            <ul class="skill-row__items">
+              <li class="skill-item">Docker &amp; Docker Compose</li>
+              <li class="skill-item">GitHub Pages</li>
+              <li class="skill-item">Apache (PHP)</li>
+              <li class="skill-item">Uvicorn / ASGI</li>
+              <li class="skill-item">CI/CD basics</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. EDUCATION & EXPERIENCE SNAPSHOT
+         ===================================================================== -->
+    <section class="section section--ruled" id="experience" aria-labelledby="journey-heading">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <div>
+            <div class="section-header__kicker">
+              <span class="tech-label tech-label--accent">03 / Credentials</span>
+              <span class="tech-label">Academic &amp; Field</span>
+            </div>
+            <h2 id="journey-heading" class="section-header__title">Education &amp; Experience</h2>
+          </div>
+          <p class="section-header__aside">
+            Formal computer science engineering training paired with five hands-on internships across government IT, AI/ML, web systems, and IoT.
+          </p>
+        </header>
+
+        <div class="journey-columns">
+          <!-- Column 1: Education -->
+          <div data-reveal>
+            <h3 class="journey-col__heading">Education</h3>
+            <ol class="ledger-list">
+              <li class="ledger-entry">
+                <span class="ledger-entry__period">Sep 2024 – Jul 2027 (Expected)</span>
+                <h4 class="ledger-entry__title">B.Tech in Computer Science &amp; Engineering</h4>
+                <p class="ledger-entry__org">Barak Valley Engineering College, Assam (Lateral Entry)</p>
+                <p class="ledger-entry__desc">
+                  Specialising in Full Stack Development, AI &amp; Data Science. Coursework includes Data Structures &amp; Algorithms, Operating Systems, DBMS, and Computer Networks.
+                </p>
+              </li>
+
+              <li class="ledger-entry">
+                <span class="ledger-entry__period">Oct 2021 – Jun 2024</span>
+                <h4 class="ledger-entry__title">Diploma in Computer Engineering</h4>
+                <p class="ledger-entry__org">Nalbari Polytechnic, Chandkuchi, Nalbari, Assam · CGPA 7.2/10</p>
+                <p class="ledger-entry__desc">
+                  Built foundational engineering skills in C/C++, Java, networking, relational databases, and full-stack web workflows.
+                </p>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Column 2: Selected Internships -->
+          <div data-reveal>
+            <h3 class="journey-col__heading">Internship Experience</h3>
+            <ol class="ledger-list">
+              <li class="ledger-entry">
+                <span class="ledger-entry__period">Jul 2026</span>
+                <h4 class="ledger-entry__title">Information Technology Intern</h4>
+                <p class="ledger-entry__org">DITEC, Government of Assam</p>
+                <p class="ledger-entry__desc">
+                  Reviewed eOffice, ePrastuti, RoW Portal, and Aadhaar AUA/KUA workflows; documented National e-Vidhan Application (NeVA) usage and studied server redundancy at Assam State Data Centre.
+                </p>
+              </li>
+
+              <li class="ledger-entry">
+                <span class="ledger-entry__period">Jul 2025</span>
+                <h4 class="ledger-entry__title">AI &amp; Machine Learning Intern</h4>
+                <p class="ledger-entry__org">Gauhati University, Guwahati</p>
+                <p class="ledger-entry__desc">
+                  Preprocessed datasets with Pandas and NumPy, trained supervised classification models using Scikit-learn, and evaluated results with confusion matrices and ROC curves.
+                </p>
+              </li>
+
+              <li class="ledger-entry">
+                <span class="ledger-entry__period">Jan 2024</span>
+                <h4 class="ledger-entry__title">Web Developer Intern</h4>
+                <p class="ledger-entry__org">PRISM Infosystems Ltd, Guwahati</p>
+                <p class="ledger-entry__desc">
+                  Developed responsive web interfaces and database-driven pages using HTML, CSS, JavaScript, Bootstrap, PHP, and parameterized MySQL queries.
+                </p>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="journey-cta" data-reveal>
+          <a href="about.html" class="btn btn--outline">
+            <span>Read Full Biography, All 5 Internships &amp; Certifications</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. CONTACT SECTION (Typography-Focused Closing Band — No Fake Form)
+         ===================================================================== -->
+    <section class="section section--secondary" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+          <div data-reveal>
+            <span class="tech-label tech-label--accent">04 / Correspondence</span>
+            <h2 id="contact-heading" class="contact__headline">Let's build something.</h2>
+            <p class="contact__note">
+              Open to software engineering internships, entry-level full-stack roles, and thoughtful technical collaborations. Reach me directly by email or explore my repositories and résumé below.
+            </p>
+          </div>
+
+          <ul class="contact-links" data-reveal>
+            <li class="contact-row">
+              <div class="contact-row__left">
+                <span class="tech-label">Direct Email</span>
+                <a href="mailto:nilimkumargogoi03@gmail.com">
+                  <span class="contact-row__value">nilimkumargogoi03@gmail.com</span>
+                </a>
+              </div>
+              <div class="contact-row__actions">
+                <button
+                  type="button"
+                  class="copy-btn"
+                  data-copy="nilimkumargogoi03@gmail.com"
+                  aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+            </li>
+
+            <li class="contact-row">
+              <div class="contact-row__left">
+                <span class="tech-label">Code &amp; Repositories</span>
+                <a href="https://github.com/Nilimkrgogoi" target="_blank" rel="noopener noreferrer">
+                  <span class="contact-row__value">github.com/Nilimkrgogoi</span>
+                </a>
+              </div>
+              <div class="contact-row__actions">
+                <a href="https://github.com/Nilimkrgogoi" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 7h10v10"></path>
+                    <path d="M7 17 17 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </li>
+
+            <li class="contact-row">
+              <div class="contact-row__left">
+                <span class="tech-label">Professional Profile</span>
+                <a href="https://linkedin.com/in/nilimkrgogoi" target="_blank" rel="noopener noreferrer">
+                  <span class="contact-row__value">linkedin.com/in/nilimkrgogoi</span>
+                </a>
+              </div>
+              <div class="contact-row__actions">
+                <a href="https://linkedin.com/in/nilimkrgogoi" target="_blank" rel="noopener noreferrer" aria-label="Open LinkedIn profile">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 7h10v10"></path>
+                    <path d="M7 17 17 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </li>
+
+            <li class="contact-row">
+              <div class="contact-row__left">
+                <span class="tech-label">Curriculum Vitae</span>
+                <a href="resume.html">
+                  <span class="contact-row__value">View Online Résumé</span>
+                </a>
+              </div>
+              <div class="contact-row__actions">
+                <a href="assets/documents/NilimkrgogoiResume.pdf" class="copy-btn" download="Nilim_Kumar_Gogoi_Resume.pdf">
+                  PDF
+                </a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       FOOTER
+       ======================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="tech-label">Nilim Kumar Gogoi — Full Stack Developer</span>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="resume.html">Résumé</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-meta">
+          <span>&copy; <span id="current-year">2026</span> Nilim Kumar Gogoi. All rights reserved.</span>
+          <span>Handcrafted with HTML5, CSS3 &amp; Vanilla JS · Assam, India</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
 </body>
 </html>

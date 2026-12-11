@@ -1,0 +1,267 @@
+/* ==========================================================================
+   ABOUT PAGE STYLESHEET — css/about.css
+   Newspaper-inspired editorial monograph & numbered timeline.
+   ========================================================================== */
+
+.page-hero {
+  padding-block: clamp(3rem, 6vw, 5rem) clamp(2.5rem, 4vw, 3.5rem);
+  border-bottom: 1px solid var(--hairline-strong);
+}
+
+.page-hero__kicker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.page-hero__title {
+  font-size: clamp(2.6rem, 6vw, 5rem);
+  line-height: 1.02;
+  max-width: 16ch;
+  margin-bottom: 1.5rem;
+}
+
+.page-hero__standfirst {
+  max-width: 60ch;
+  font-size: clamp(1.05rem, 1.5vw, 1.22rem);
+  color: var(--ink-muted);
+}
+
+/* Newspaper-inspired multi-column editorial grid */
+.editorial-sheet {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.85fr);
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.editorial-columns {
+  column-count: 2;
+  column-gap: 2.5rem;
+  column-rule: 1px solid var(--hairline);
+}
+
+.editorial-columns p {
+  color: var(--ink-muted);
+  margin-bottom: 1.15rem;
+  break-inside: avoid;
+}
+
+.editorial-columns p:first-child::first-letter {
+  font-family: var(--font-serif);
+  font-size: 3.1rem;
+  line-height: 0.85;
+  float: left;
+  padding-right: 0.5rem;
+  padding-top: 0.15rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* Sidebar dossier box (no photo — crisp typography & hairline rules) */
+.dossier-box {
+  border: 1px solid var(--hairline-strong);
+  padding: 1.75rem;
+  background-color: var(--bg);
+}
+
+.dossier-box__title {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--accent);
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--hairline-strong);
+  margin-bottom: 1rem;
+}
+
+.dossier-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.dossier-item {
+  padding-block: 0.75rem;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.dossier-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.dossier-item dt {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-subtle);
+  margin-bottom: 0.2rem;
+}
+
+.dossier-item dd {
+  font-size: var(--text-sm);
+  color: var(--ink);
+}
+
+/* Numbered Chronological Timeline */
+.numbered-timeline {
+  border-top: 1px solid var(--hairline-strong);
+}
+
+.timeline-row {
+  display: grid;
+  grid-template-columns: 72px 190px 1fr;
+  gap: 1rem 2rem;
+  padding-block: 2rem;
+  border-bottom: 1px solid var(--hairline);
+  align-items: start;
+}
+
+.timeline-row__num {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.timeline-row__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.timeline-row__role {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.timeline-row__org {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 0.65rem;
+}
+
+.timeline-row__points {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+.timeline-row__points li {
+  position: relative;
+  padding-left: 1.1rem;
+}
+
+.timeline-row__points li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+/* 3-Column Editorial Blocks: Interests, Objectives, Personal Notes */
+.tri-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  border-top: 1px solid var(--hairline-strong);
+  border-bottom: 1px solid var(--hairline-strong);
+}
+
+.tri-col {
+  padding: 2rem;
+  border-right: 1px solid var(--hairline);
+}
+
+.tri-col:first-child {
+  padding-left: 0;
+}
+
+.tri-col:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.tri-col__title {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  margin-bottom: 1rem;
+}
+
+.tri-col__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+}
+
+/* Certifications & Achievements Ledger */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem 2.5rem;
+}
+
+.cert-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.cert-item__title {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.cert-item__issuer {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+}
+
+@media (max-width: 960px) {
+  .editorial-sheet,
+  .tri-columns,
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .editorial-columns {
+    column-count: 1;
+  }
+
+  .timeline-row {
+    grid-template-columns: 56px 1fr;
+  }
+
+  .timeline-row__meta {
+    grid-column: 2;
+  }
+
+  .timeline-row__content {
+    grid-column: 1 / -1;
+  }
+
+  .tri-col {
+    padding: 1.75rem 0;
+    border-right: none;
+    border-bottom: 1px solid var(--hairline);
+  }
+
+  .tri-col:last-child {
+    border-bottom: none;
+  }
+}

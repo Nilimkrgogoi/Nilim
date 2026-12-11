@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Home Security System — Case Study | Nilim Kumar Gogoi</title>
+  <meta name="description" content="Case study for Arduino Smart Home Security System built with C/C++, HC-SR04 ultrasonic sensor, LDR, LEDs, and buzzer.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/projects.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-bar">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="../index.html" class="nav-link">Home</a>
+          <a href="../projects.html" class="nav-link" aria-current="page">Work</a>
+          <a href="../about.html" class="nav-link">About</a>
+          <a href="../resume.html" class="nav-link">Résumé</a>
+          <a href="../index.html#contact" class="nav-link">Contact</a>
+        </nav>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <span>Menu</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+        </button>
+      </div>
+      <div class="nav-subbar">
+        <span class="tech-label nav-subbar__location"><span class="nav-subbar__marker" aria-hidden="true"></span>Based in Assam, India.</span>
+        <span class="tech-label nav-subbar__right">Case Study · 06</span>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <div class="container">
+        <nav class="mobile-drawer__list" aria-label="Mobile navigation">
+          <a href="../index.html" class="mobile-drawer__link"><span>Home</span><span class="tech-label">01</span></a>
+          <a href="../projects.html" class="mobile-drawer__link" aria-current="page"><span>Work</span><span class="tech-label">02</span></a>
+          <a href="../about.html" class="mobile-drawer__link"><span>About</span><span class="tech-label">03</span></a>
+          <a href="../resume.html" class="mobile-drawer__link"><span>Résumé</span><span class="tech-label">04</span></a>
+          <a href="../index.html#contact" class="mobile-drawer__link"><span>Contact</span><span class="tech-label">05</span></a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="case-breadcrumb">
+      <div class="container">
+        <a href="../projects.html" class="inline-link">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"></path><path d="m12 19-7-7 7-7"></path></svg>
+          <span>Back to All Projects</span>
+        </a>
+      </div>
+    </div>
+
+    <section class="case-hero">
+      <div class="container">
+        <div class="case-hero__top" data-reveal>
+          <span class="case-hero__num">Case Study 06</span>
+          <span class="tech-label">Embedded &amp; IoT · Arduino Uno / C++</span>
+        </div>
+        <h1 class="case-hero__title" data-reveal>Smart Home Security System</h1>
+        <p class="case-hero__summary" data-reveal>
+          An Arduino Uno embedded prototype designed during my NIELIT IoT internship—combining ultrasonic distance sensing, ambient light monitoring, visual LED indicators, and buzzer alerts to detect unauthorized proximity.
+        </p>
+        <div class="case-hero__actions" data-reveal>
+          <a href="https://github.com/Nilimkrgogoi/Smart-Home-Security-System" class="btn" target="_blank" rel="noopener noreferrer">
+            <span>View GitHub Repository</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <dl class="case-specs" data-reveal>
+        <div class="case-spec"><dt>Microcontroller</dt><dd>Arduino Uno</dd></div>
+        <div class="case-spec"><dt>Firmware</dt><dd>Embedded C / C++ (.ino)</dd></div>
+        <div class="case-spec"><dt>Sensors</dt><dd>HC-SR04 Ultrasonic + LDR</dd></div>
+        <div class="case-spec"><dt>Actuators</dt><dd>Buzzer + Status LEDs</dd></div>
+      </dl>
+    </section>
+
+    <section class="case-body">
+      <div class="container">
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">01 / Problem</span>
+            <h2 class="case-section__heading">Low-cost perimeter alerting</h2>
+          </div>
+          <div class="prose">
+            <p>
+              Basic residential entryways often lack real-time proximity and ambient-light awareness without expensive commercial alarm hardware. The objective was to prototype a deterministic, low-power alert circuit using standard microcontroller components.
+            </p>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">02 / Solution</span>
+            <h2 class="case-section__heading">Sensor-driven microcontroller loop</h2>
+          </div>
+          <div class="prose">
+            <p>
+              Wired an Arduino Uno to poll an HC-SR04 ultrasonic rangefinder and an analog Light Dependent Resistor (LDR) on a breadboard. When measured distance drops below the safe threshold or light conditions shift unexpectedly, the microcontroller switches LED states and triggers an audible buzzer alarm.
+            </p>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">03 / Technologies</span>
+            <h2 class="case-section__heading">Hardware &amp; pinout</h2>
+          </div>
+          <div>
+            <ul class="case-list">
+              <li><strong>Arduino Uno &amp; C/C++:</strong> Real-time pulse timing (<code>pulseIn</code>) and analog threshold polling in <code>Arduino_Smart_Home_Security.ino</code>.</li>
+              <li><strong>HC-SR04 Ultrasonic Sensor:</strong> Trigger mapped to <code>D2</code>, Echo mapped to <code>D5</code>.</li>
+              <li><strong>LDR Sensor:</strong> Analog light level read via pin <code>A0</code>.</li>
+              <li><strong>Feedback Outputs:</strong> Alert LED (<code>D10</code>), Red LED (<code>D7</code>), Green LED (<code>D12</code>), and Piezo Buzzer (<code>D8</code>).</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">04 / Architecture</span>
+            <h2 class="case-section__heading">Signal flow</h2>
+          </div>
+          <div>
+            <pre class="case-arch-box">HC-SR04 (D2/D5) ──▶ Distance Calculation ──┐
+                                          ├──▶ Arduino Uno Loop ──▶ Safe: Green LED (D12)
+LDR Sensor (A0) ──▶ Analog Light Read ────┘                     └─▶ Alert: Red/Alert LEDs + Buzzer (D8)</pre>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">05 / Functionality</span>
+            <h2 class="case-section__heading">Core capabilities</h2>
+          </div>
+          <div>
+            <ul class="case-list">
+              <li>Continuous ultrasonic distance measurement to detect nearby movement or door/window opening.</li>
+              <li>Ambient light monitoring via LDR to detect lighting anomalies.</li>
+              <li>Immediate visual status transitions between Green (clear) and Red/Alert LEDs paired with buzzer notification.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case-section" data-reveal>
+          <div class="case-section__label">
+            <span class="tech-label tech-label--accent">06 / Challenges</span>
+            <h2 class="case-section__heading">Engineering lessons</h2>
+          </div>
+          <div class="prose">
+            <p>
+              Calibrating ultrasonic echo timeouts and filtering noisy sensor spikes taught me how hardware tolerances and polling intervals directly affect false-positive alert rates in embedded systems.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container">
+      <nav class="case-pagination" aria-label="Case study pagination">
+        <a href="exam-cell-management.html" class="case-pagination__link">
+          <span class="tech-label">Previous Case Study</span>
+          <span class="case-pagination__title">← 05 / Exam Cell Management System</span>
+        </a>
+        <a href="digital-sewa-assam.html" class="case-pagination__link">
+          <span class="tech-label">Next Case Study</span>
+          <span class="case-pagination__title">01 / Digital Seva Assam →</span>
+        </a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="tech-label">Nilim Kumar Gogoi — Full Stack Developer</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="../index.html">Home</a>
+          <a href="../projects.html">Work</a>
+          <a href="../about.html">About</a>
+          <a href="../resume.html">Résumé</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+        <div class="footer-meta">
+          <span>&copy; <span id="current-year">2026</span> Nilim Kumar Gogoi. All rights reserved.</span>
+          <span>Handcrafted with HTML5, CSS3 &amp; Vanilla JS · Assam, India</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+</body>
+</html>

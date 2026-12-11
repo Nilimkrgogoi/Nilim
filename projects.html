@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work &amp; Case Studies — Nilim Kumar Gogoi</title>
+  <meta name="description" content="Complete project archive and technical case studies by Nilim Kumar Gogoi: Digital Seva Assam, Smart Attendance System, Edge Computing Simulation, Assam Tourism Portal, Exam Cell Management System, and Smart Home Security System.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/projects.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-bar">
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="projects.html" class="nav-link" aria-current="page">Work</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="resume.html" class="nav-link">Résumé</a>
+          <a href="index.html#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu">
+          <span>Menu</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="nav-subbar">
+        <span class="tech-label nav-subbar__location">
+          <span class="nav-subbar__marker" aria-hidden="true"></span>
+          Based in Assam, India.
+        </span>
+        <span class="tech-label nav-subbar__right">Project Exhibition · 06 Works</span>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <div class="container">
+        <nav class="mobile-drawer__list" aria-label="Mobile navigation">
+          <a href="index.html" class="mobile-drawer__link"><span>Home</span><span class="tech-label">01</span></a>
+          <a href="projects.html" class="mobile-drawer__link" aria-current="page"><span>Work</span><span class="tech-label">02</span></a>
+          <a href="about.html" class="mobile-drawer__link"><span>About</span><span class="tech-label">03</span></a>
+          <a href="resume.html" class="mobile-drawer__link"><span>Résumé</span><span class="tech-label">04</span></a>
+          <a href="index.html#contact" class="mobile-drawer__link"><span>Contact</span><span class="tech-label">05</span></a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="projects-hero">
+      <div class="container" data-reveal>
+        <span class="tech-label tech-label--accent">Work / Archive</span>
+        <h1 class="projects-hero__title">Selected Engineering Works.</h1>
+        <p class="projects-hero__lead">
+          Six documented projects spanning civic service portals, computer vision attendance tracking, discrete-event edge server simulation, statutory governance platforms, academic exam workflows, and Arduino IoT prototyping.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Category Filter Bar -->
+        <div class="filter-bar" data-reveal>
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">All (06)</button>
+            <button type="button" class="filter-tab" data-filter="fullstack" role="tab" aria-selected="false">Full Stack Web</button>
+            <button type="button" class="filter-tab" data-filter="python" role="tab" aria-selected="false">Python &amp; Simulation</button>
+            <button type="button" class="filter-tab" data-filter="iot" role="tab" aria-selected="false">Embedded &amp; IoT</button>
+          </div>
+          <span class="tech-label" id="filter-count">Showing 6 of 6 projects</span>
+        </div>
+
+        <div class="archive-list">
+          <!-- 01 Digital Seva Assam -->
+          <article class="archive-item" data-category="fullstack" data-reveal>
+            <span class="archive-item__num">01</span>
+            <div>
+              <div class="archive-item__meta">
+                <span class="tech-label tech-label--accent">Civic Web Portal</span>
+                <span class="tech-label">PHP 8.4 · PostgreSQL / Supabase</span>
+              </div>
+              <h2 class="archive-item__title">
+                <a href="projects/digital-sewa-assam.html">Digital Seva Assam</a>
+              </h2>
+              <p class="archive-item__desc">
+                Online citizen facilitation portal supporting 26+ Assam digital services with citizen authentication, structured document uploads, unique application tracking IDs, payment status tracking, and an admin verification dashboard.
+              </p>
+              <ul class="archive-item__tags">
+                <li class="tag">PHP 8.4</li>
+                <li class="tag">PostgreSQL</li>
+                <li class="tag">JavaScript</li>
+                <li class="tag">HTML5 / CSS3</li>
+                <li class="tag">Docker</li>
+              </ul>
+              <div class="archive-item__actions">
+                <a href="projects/digital-sewa-assam.html" class="inline-link">
+                  <span>Read Case Study</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+                <a href="https://github.com/Nilimkrgogoi/digital-sewa-assam" class="inline-link" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub Repository</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 Smart Attendance System -->
+          <article class="archive-item" data-category="python" data-reveal>
+            <span class="archive-item__num">02</span>
+            <div>
+              <div class="archive-item__meta">
+                <span class="tech-label tech-label--accent">Computer Vision App</span>
+                <span class="tech-label">Python · Streamlit · OpenCV</span>
+              </div>
+              <h2 class="archive-item__title">
+                <a href="projects/smart-attendance-system.html">Smart Attendance System</a>
+              </h2>
+              <p class="archive-item__desc">
+                Streamlit web application that automates employee check-in and check-out via 12-digit QR codes and OpenCV Haar-cascade face recognition, complete with time-window enforcement, photo audit logs, and CSV export.
+              </p>
+              <ul class="archive-item__tags">
+                <li class="tag">Python</li>
+                <li class="tag">Streamlit</li>
+                <li class="tag">OpenCV</li>
+                <li class="tag">SQLite</li>
+                <li class="tag">QR Decoding</li>
+              </ul>
+              <div class="archive-item__actions">
+                <a href="projects/smart-attendance-system.html" class="inline-link">
+                  <span>Read Case Study</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+                <a href="https://github.com/Nilimkrgogoi/smart_attendance_system" class="inline-link" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub Repository</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 Edge Computing Simulation -->
+          <article class="archive-item" data-category="python fullstack" data-reveal>
+            <span class="archive-item__num">03</span>
+            <div>
+              <div class="archive-item__meta">
+                <span class="tech-label tech-label--accent">B.Tech Major Project</span>
+                <span class="tech-label">FastAPI · SimPy · Chart.js</span>
+              </div>
+              <h2 class="archive-item__title">
+                <a href="projects/edge-computing-simulation.html">Edge Computing Simulation (EdgeScope)</a>
+              </h2>
+              <p class="archive-item__desc">
+                Simulation workbench studying the effect of edge server count on task completion time under Round Robin server allocation. Features deterministic seeded workloads, timeline replay, multi-seed comparison sweeps, and Pytest verification.
+              </p>
+              <ul class="archive-item__tags">
+                <li class="tag">Python</li>
+                <li class="tag">FastAPI</li>
+                <li class="tag">SimPy</li>
+                <li class="tag">SQLite</li>
+                <li class="tag">Chart.js</li>
+              </ul>
+              <div class="archive-item__actions">
+                <a href="projects/edge-computing-simulation.html" class="inline-link">
+                  <span>Read Case Study</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+                <a href="https://github.com/Nilimkrgogoi/Edge_Computing" class="inline-link" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub Repository</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 Assam Tourism Portal -->
+          <article class="archive-item" data-category="fullstack python" data-reveal>
+            <span class="archive-item__num">04</span>
+            <div>
+              <div class="archive-item__meta">
+                <span class="tech-label tech-label--accent">Statutory Governance Platform</span>
+                <span class="tech-label">FastAPI · SQLAlchemy · Jinja2</span>
+              </div>
+              <h2 class="archive-item__title">
+                <a href="projects/assam-tourism.html">Assam Tourism Portal (Awesome Assam)</a>
+              </h2>
+              <p class="archive-item__desc">
+                Digital governance portal built under the Assam Tourism (Development and Registration) Act, 2024. Links all 35 Assam districts to District Tourism Officers with 5 RBAC roles, Section 8 grievance redressal, and bilingual English/Assamese support.
+              </p>
+              <ul class="archive-item__tags">
+                <li class="tag">FastAPI</li>
+                <li class="tag">SQLAlchemy</li>
+                <li class="tag">SQLite</li>
+                <li class="tag">Jinja2</li>
+                <li class="tag">Pytest</li>
+              </ul>
+              <div class="archive-item__actions">
+                <a href="projects/assam-tourism.html" class="inline-link">
+                  <span>Read Case Study</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+                <a href="https://github.com/Nilimkrgogoi/assam_tourism_demo" class="inline-link" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub Repository</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 Exam Cell Management System -->
+          <article class="archive-item" data-category="fullstack" data-reveal>
+            <span class="archive-item__num">05</span>
+            <div>
+              <div class="archive-item__meta">
+                <span class="tech-label tech-label--accent">Academic Administration</span>
+                <span class="tech-label">PHP · MySQL · Bootstrap</span>
+              </div>
+              <h2 class="archive-item__title">
+                <a href="projects/exam-cell-management.html">Exam Cell Management System</a>
+              </h2>
+              <p class="archive-item__desc">
+                Institutional examination management system built for academic workflows: student enrollment across branches and semesters, seat allocation, attendance logging, faculty marks entry, NC/DC status declarations, and marksheet output.
+              </p>
+              <ul class="archive-item__tags">
+                <li class="tag">PHP</li>
+                <li class="tag">MySQL</li>
+                <li class="tag">JavaScript</li>
+                <li class="tag">Bootstrap</li>
+                <li class="tag">HTML / CSS</li>
+              </ul>
+              <div class="archive-item__actions">
+                <a href="projects/exam-cell-management.html" class="inline-link">
+                  <span>Read Case Study</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+                <a href="https://github.com/Nilimkrgogoi/Exam-cell-management-system-" class="inline-link" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub Repository</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06 Smart Home Security System -->
+          <article class="archive-item" data-category="iot" data-reveal>
+            <span class="archive-item__num">06</span>
+            <div>
+              <div class="archive-item__meta">
+                <span class="tech-label tech-label--accent">Embedded &amp; Hardware</span>
+                <span class="tech-label">Arduino Uno · C/C++ · Sensors</span>
+              </div>
+              <h2 class="archive-item__title">
+                <a href="projects/smart-home-security.html">Smart Home Security System</a>
+              </h2>
+              <p class="archive-item__desc">
+                IoT security prototype built on Arduino Uno interfacing an HC-SR04 ultrasonic sensor, LDR light sensor, alert LEDs, and a buzzer to monitor proximity breaches and ambient thresholds in real time.
+              </p>
+              <ul class="archive-item__tags">
+                <li class="tag">Arduino Uno</li>
+                <li class="tag">C / C++</li>
+                <li class="tag">HC-SR04</li>
+                <li class="tag">LDR Sensor</li>
+                <li class="tag">Circuit Design</li>
+              </ul>
+              <div class="archive-item__actions">
+                <a href="projects/smart-home-security.html" class="inline-link">
+                  <span>Read Case Study</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+                <a href="https://github.com/Nilimkrgogoi/Smart-Home-Security-System" class="inline-link" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub Repository</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="tech-label">Nilim Kumar Gogoi — Full Stack Developer</span>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="resume.html">Résumé</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <div class="footer-meta">
+          <span>&copy; <span id="current-year">2026</span> Nilim Kumar Gogoi. All rights reserved.</span>
+          <span>Handcrafted with HTML5, CSS3 &amp; Vanilla JS · Assam, India</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>
