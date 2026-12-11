@@ -635,6 +635,10 @@ h3,
    9. RESPONSIVE BREAKPOINTS
    -------------------------------------------------------------------------- */
 @media (max-width: 768px) {
+  .nav-bar {
+    justify-content: flex-end;
+  }
+
   .nav-links {
     display: none;
   }
