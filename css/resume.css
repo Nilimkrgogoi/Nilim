@@ -94,15 +94,14 @@
 }
 
 .resume-block__heading {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--accent);
-  padding-bottom: 0.45rem;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  padding-bottom: 0.4rem;
   border-bottom: 1px solid var(--hairline);
-  margin-bottom: 1rem;
+  margin-bottom: 0.9rem;
 }
 
 .resume-summary {
