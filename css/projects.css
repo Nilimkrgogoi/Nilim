@@ -228,6 +228,51 @@
   font-weight: 500;
 }
 
+.case-spec dd a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.1rem 0.5rem;
+  margin-inline: 0.15rem;
+  border: 1px solid var(--accent);
+  background-color: var(--accent-tint);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 2px;
+  transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease;
+}
+
+.case-spec dd a::after {
+  content: "↗";
+  font-size: 0.85em;
+  line-height: 1;
+}
+
+.case-spec dd a:hover {
+  background-color: var(--accent);
+  color: var(--bg);
+  text-decoration-color: var(--bg);
+}
+
+.prose a {
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+.prose a:hover {
+  color: var(--accent);
+}
+
 /* Case Study Narrative Grid */
 .case-body {
   padding-block: clamp(3rem, 6vw, 5rem);
