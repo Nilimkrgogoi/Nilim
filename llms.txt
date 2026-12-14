@@ -32,9 +32,9 @@ This optional, supplementary index summarizes verified public portfolio informat
 - **Tools & Deployment:** Git, GitHub, VS Code, Linux (Ubuntu), Postman, Figma, Docker & Docker Compose, GitHub Pages, Apache, Uvicorn
 
 ## Featured Projects
-- [Digital Seva Assam](https://nilimkrgogoi.github.io/Nilim/projects/digital-sewa-assam.html): PHP 8.4, PostgreSQL (Supabase), and Docker citizen service portal (https://github.com/Nilimkrgogoi/digital-sewa-assam).
+- [Digital Sewa Assam](https://nilimkrgogoi.github.io/Nilim/projects/digital-sewa-assam.html): PHP 8.4, PostgreSQL (Supabase), and Docker citizen service portal (https://github.com/Nilimkrgogoi/digital-sewa-assam).
 - [Smart Attendance System](https://nilimkrgogoi.github.io/Nilim/projects/smart-attendance-system.html): Python, Streamlit, OpenCV face recognition, QR code, and SQLite attendance portal (https://github.com/Nilimkrgogoi/smart_attendance_system).
-- [Edge Computing Simulation (EdgeScope)](https://nilimkrgogoi.github.io/Nilim/projects/edge-computing-simulation.html): FastAPI, SimPy, SQLite, and Chart.js Round Robin simulation workbench (https://github.com/Nilimkrgogoi/Edge_Computing).
+- [Edge Computing Simulation (Edge Server Simulator)](https://nilimkrgogoi.github.io/Nilim/projects/edge-computing-simulation.html): FastAPI, SimPy, SQLite, and Chart.js Round Robin simulation workbench (https://github.com/Nilimkrgogoi/Edge_Computing).
 - [Assam Tourism Portal (Awesome Assam)](https://nilimkrgogoi.github.io/Nilim/projects/assam-tourism.html): FastAPI, SQLAlchemy, SQLite, and Jinja2 statutory tourism governance portal across 35 Assam districts (https://github.com/Nilimkrgogoi/assam_tourism_demo).
 - [Exam Cell Management System](https://nilimkrgogoi.github.io/Nilim/projects/exam-cell-management.html): PHP, MySQL, JavaScript, and Bootstrap examination administration portal (https://github.com/Nilimkrgogoi/Exam-cell-management-system-).
 - [Smart Home Security System](https://nilimkrgogoi.github.io/Nilim/projects/smart-home-security.html): Arduino Uno C/C++ IoT prototype with HC-SR04 ultrasonic and LDR sensors (https://github.com/Nilimkrgogoi/Smart-Home-Security-System).
