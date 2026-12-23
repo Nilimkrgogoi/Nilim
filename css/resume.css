@@ -191,4 +191,26 @@
     font-size: 9.6pt;
     line-height: 1.16;
   }
+
+  /* Keep the printed résumé on one A4 page */
+  .harvard-section {
+    margin-top: 0.5rem;
+  }
+
+  .harvard-section-title {
+    margin-bottom: 0.25rem;
+  }
+
+  .harvard-entry {
+    margin-bottom: 0.3rem;
+  }
+
+  .harvard-bullets {
+    margin-top: 0;
+  }
+
+  .harvard-bullets li,
+  .harvard-skill-line {
+    margin-bottom: 0;
+  }
 }
