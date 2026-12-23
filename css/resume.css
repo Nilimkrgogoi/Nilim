@@ -9,7 +9,7 @@
 
 /* Action bar above the framed resume sheet */
 .resume-toolbar {
-  max-width: 880px;
+  max-width: 820px;
   margin-inline: auto;
   margin-bottom: 1.5rem;
   display: flex;
