@@ -42,7 +42,7 @@
   padding: clamp(1.75rem, 4.5vw, 3rem) clamp(1.5rem, 4.5vw, 3.25rem);
   font-family: "Times New Roman", "Liberation Serif", Times, Georgia, serif;
   font-size: 0.96rem;
-  line-height: 1.28;
+  line-height: 1.5;
 }
 
 .resume-sheet a {
