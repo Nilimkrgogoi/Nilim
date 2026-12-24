@@ -482,12 +482,6 @@
   min-width: 0;
 }
 
-.contact-row__left a:has(.brand-icon) {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.65rem;
-}
-
 .contact-row__value {
   font-family: var(--font-serif);
   font-size: 1.25rem;
